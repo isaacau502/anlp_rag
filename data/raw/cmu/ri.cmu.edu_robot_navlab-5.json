@@ -1,0 +1,8 @@
+{
+  "source_url": "https://www.ri.cmu.edu/robot/navlab-5",
+  "domain": "ri.cmu.edu",
+  "title": "Navlab 5",
+  "scraped_date": "2026-02-24",
+  "content": "Most famous for the No Hands Across America Navlab 5 USA tour in July 1995. During this tour of America, which was sponsored by Delco Electronics, AssistWare Technology, and Carnegie Mellon University, two researcher from CMU’s Robotics Institute “drove” from Pittsburgh, PA to San Diego, CA using the RALPH computer program. RALPH (Rapidly Adapting Lateral Position Handler) uses video images to determine the location of the road ahead and the appropriate steering direction to keep the vehicle on the road. (The researchers handled the throttle and brake.)\nMore information about the vehicle and the trip.\nAn overview of some of the autonomous vehicles from CMU on the RI YouTube channel features NavLab 5.",
+  "tables": []
+}

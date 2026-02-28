@@ -1,0 +1,21 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/pittsburgh-zoo-aquarium",
+  "domain": "visitpittsburgh.com",
+  "title": "Pittsburgh Zoo & Aquarium",
+  "scraped_date": "2026-02-24",
+  "content": "Pittsburgh Zoo & Aquarium\nEnjoy a family experience that fosters understanding, respect, and appreciation of wildlife with a visit to the Pittsburgh Zoo. Visit 8,000 animals from around the world and under the sea! The Pittsburgh Zoo & Aquarium inspires guests with the incredible variety of creatures with whom we share our planet. There is so much to explore at the Zoo, we provide 77 acres of fun! The Pittsburgh Zoo & Aquarium is open every day of the year except Thanksgiving, Christmas, and New Year’s Day. Prices vary.\nhttps://www.pittsburghzoo.org/plan-your-visit/\nAmenities\n- Free Parking\n- Group Rates Available\n- Motorcoach Parking\n- Parking Available\nThreshold360 Virtual Tour\nMeeting Spaces\nAquarium\n- Occupancy: 230 - 600\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 230 |\n| Reception | 600 |\nAsian Forest & African Savanna\n- Occupancy: 500 - 500\n| Configuration | Occupancy |\n|---|---|\n| Reception | 500 |\nEntire Facility\nGarden Tent\n- Occupancy: 500 - 1000\n- Area: 7,200 square feet\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 500 |\n| Reception | 1000 |\nKid's Kingdom\n- Occupancy: 3000 - 3000\n| Configuration | Occupancy |\n|---|---|\n| Reception | 3000 |\nKids Kingdom Picnic Pavillion\n- Occupancy: 40 - 40\n| Configuration | Occupancy |\n|---|---|\n| Reception | 40 |\nLecture Hall\n- Occupancy: 120 - 250\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 120 |\n| Reception | 250 |\nNational City Pavillion\n- Occupancy: 192 - 192\n| Configuration | Occupancy |\n|---|---|\n| Reception | 192 |\nSafari Plaza\n- Occupancy: 500 - 500\n| Configuration | Occupancy |\n|---|---|\n| Reception | 500 |\nVillage Picnic Pavillion\n- Occupancy: 80 - 80\n| Configuration | Occupancy |\n|---|---|\n| Reception | 80 |\nWater's Edge (access to Pier Town & indoors)\n- Occupancy: 140 - 250\n- Area: 2,419 square feet\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 140 |\n| Reception | 250 |\nWater's Edge Conference Room\n- Occupancy: 40 - 40\n| Configuration | Occupancy |\n|---|---|\n| Reception | 40 |\nWorlds of Discovery\n- Occupancy: 1000 - 1000\n| Configuration | Occupancy |\n|---|---|\n| Reception | 1000 |",
+  "tables": [
+    "Configuration | Occupancy\nBanquet | 230\nReception | 600",
+    "Configuration | Occupancy\nReception | 500",
+    "Configuration | Occupancy\nBanquet | 500\nReception | 1000",
+    "Configuration | Occupancy\nReception | 3000",
+    "Configuration | Occupancy\nReception | 40",
+    "Configuration | Occupancy\nBanquet | 120\nReception | 250",
+    "Configuration | Occupancy\nReception | 192",
+    "Configuration | Occupancy\nReception | 500",
+    "Configuration | Occupancy\nReception | 80",
+    "Configuration | Occupancy\nBanquet | 140\nReception | 250",
+    "Configuration | Occupancy\nReception | 40",
+    "Configuration | Occupancy\nReception | 1000"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source_url": "https://auctions.nhl.com/iSynApp/allAuction.action?sid=1100803&rc=20&pgmode1=teamsearch&pgcust1=penguins&pgcust2=&pgcust3=panname_teamName_s&qt[0].type=fieldmatch&qt[0].name=panname_teamName_s&qt[0].value1=penguins&navid=auctions-nav-penguins",
+  "domain": "auctions.nhl.com",
+  "title": "",
+  "scraped_date": "2026-02-24",
+  "content": "Real Time Bid Refresh is no longer active on the site\nClick \"Reactivate\" below to enable Real Time Bid Refresh and see the most recent bidding activity, or click \"Cancel\" to keep it disabled. Please visit the FAQ page to learn more about Real Time Bid Refresh.\nAbout Text Bidding\nText Bidding has been added to NHL auction in order for you to bid wherever and whenever you'd like directly from your phone. This new feature allows you to place bids, receive bidding notifications, and confirmation notifications directly by text. In order to use this new feature please remember to opt-in within the Text Bidding section of your account to the terms and conditions as well as have your credit card on file.\nOnce you have successfully activated text bidding, here’s how you get started:\nSend \"<Text reference number>\";\"<bid Amount>\" to +13155831939 and your bid will be placed.\nYou can get the auction Text reference number from both listing pages and each auction page. Look for the mobile sign!\nAs an example: Sending NHL123;20 to +13155831939 will place a bid of $20 on auction with Text reference number NHL123.",
+  "tables": []
+}

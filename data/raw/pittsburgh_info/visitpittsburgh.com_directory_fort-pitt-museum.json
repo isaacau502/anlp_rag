@@ -1,0 +1,11 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/fort-pitt-museum",
+  "domain": "visitpittsburgh.com",
+  "title": "Fort Pitt Museum",
+  "scraped_date": "2026-02-24",
+  "content": "Fort Pitt Museum\nThe Fort Pitt Museum explores Western Pennsylvania’s role during the French & Indian War, the American Revolution and the birth of Pittsburgh.\nAmenities\n- Group Rates Available\nThreshold360 Virtual Tour\nMeeting Spaces\nRoom 1\n- Occupancy: 70 - 400\n- Area: 17,000 square feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 70 |\n| Banquet | 250 |\n| Reception | 400 |\nRoom 2\n- Occupancy: 50 - 100\n- Area: 15,000 square feet\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 50 |\n| Reception | 100 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 70\nBanquet | 250\nReception | 400",
+    "Configuration | Occupancy\nBanquet | 50\nReception | 100"
+  ]
+}

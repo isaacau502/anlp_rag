@@ -1,0 +1,218 @@
+# sites.yaml — General web scraper configuration
+# Each category has an output_subdir and a list of sites with url + max_depth.
+# Run: python scraping/scrape_general.py --config config/sites.yaml [--category <name>] [--force]
+
+wikipedia:
+  # Handled by scraping/scrape_wikipedia.py — skip here
+  output_subdir: "wikipedia"
+  sites:
+  # Core City & History
+    - url: "https://en.wikipedia.org/wiki/Pittsburgh"
+    - url: "https://en.wikipedia.org/wiki/History_of_Pittsburgh"
+    - url: "https://en.wikipedia.org/wiki/Great_Fire_of_Pittsburgh"
+    - url: "https://en.wikipedia.org/wiki/Homestead_strike"
+    
+    # Key Neighborhoods
+    - url: "https://en.wikipedia.org/wiki/Strip_District,_Pittsburgh"
+    - url: "https://en.wikipedia.org/wiki/Lawrenceville,_Pittsburgh"
+    - url: "https://en.wikipedia.org/wiki/Squirrel_Hill,_Pittsburgh"
+    - url: "https://en.wikipedia.org/wiki/North_Shore,_Pittsburgh"
+    
+    # Universities
+    - url: "https://en.wikipedia.org/wiki/University_of_Pittsburgh"
+    
+    # Landmarks, Parks & Bridges
+    - url: "https://en.wikipedia.org/wiki/Cathedral_of_Learning"
+    - url: "https://en.wikipedia.org/wiki/Duquesne_Incline"
+    - url: "https://en.wikipedia.org/wiki/Monongahela_Incline"
+    - url: "https://en.wikipedia.org/wiki/Point_State_Park"
+    - url: "https://en.wikipedia.org/wiki/Fort_Pitt_(Pennsylvania)"
+    - url: "https://en.wikipedia.org/wiki/Frick_Park"
+    - url: "https://en.wikipedia.org/wiki/Roberto_Clemente_Bridge"
+    - url: "https://en.wikipedia.org/wiki/Smithfield_Street_Bridge"
+    
+    # Sports Franchises & Venues
+    - url: "https://en.wikipedia.org/wiki/Pittsburgh_Steelers"
+    - url: "https://en.wikipedia.org/wiki/Pittsburgh_Penguins"
+    - url: "https://en.wikipedia.org/wiki/Pittsburgh_Pirates"
+    - url: "https://en.wikipedia.org/wiki/Acrisure_Stadium"
+    - url: "https://en.wikipedia.org/wiki/PPG_Paints_Arena"
+    - url: "https://en.wikipedia.org/wiki/PNC_Park"
+    - url: "https://en.wikipedia.org/wiki/Forbes_Field"
+    - url: "https://en.wikipedia.org/wiki/Three_Rivers_Stadium"
+    
+    # Notable Figures
+    - url: "https://en.wikipedia.org/wiki/Roberto_Clemente"
+    - url: "https://en.wikipedia.org/wiki/Chuck_Noll"
+    - url: "https://en.wikipedia.org/wiki/Andy_Warhol"
+    
+    # Museums & Institutions
+    - url: "https://en.wikipedia.org/wiki/Carnegie_Museums_of_Pittsburgh"
+    - url: "https://en.wikipedia.org/wiki/Senator_John_Heinz_History_Center"
+    - url: "https://en.wikipedia.org/wiki/Phipps_Conservatory_and_Botanical_Gardens"
+    - url: "https://en.wikipedia.org/wiki/The_Andy_Warhol_Museum"
+    - url: "https://en.wikipedia.org/wiki/Mattress_Factory"
+
+cmu:
+  output_subdir: "cmu"
+  sites:
+    - url: "https://www.cmu.edu/about/"
+      max_depth: 1  # Depth 1 is enough to get Leadership, Traditions, etc.
+    - url: "https://www.cmu.edu/about/history.html"
+      max_depth: 1
+    - url: "https://www.cmu.edu/hub/bulletin/"
+      max_depth: 2  # Depth 2 to click through Colleges -> Departments/Courses
+    - url: "https://cmubuggy.org/reference/Main_Page"
+      max_depth: 1  # Depth 2 to capture the main wiki articles and rulebooks
+    - url: "https://thetartan.org/"
+      max_depth: 1  # Depth 1 gets current front-page articles and campus news
+
+events:
+  output_subdir: "events"
+  sites:
+    - url: "https://pittsburgh.events/"
+      max_depth: 1  # Changed to 1 so you actually get the event description pages, not just the list
+    - url: "https://downtownpittsburgh.com/events/"
+      max_depth: 1
+    - url: "https://community.pghcitypaper.com/pittsburgh/EventSearch?v=d"
+      max_depth: 1
+    - url: "https://events.cmu.edu/"
+      max_depth: 1
+    - url: "https://www.cmu.edu/engage/events"
+      max_depth: 1
+
+pittsburgh_info:
+  output_subdir: "pittsburgh_info"
+  sites:
+    - url: "https://pittsburghpa.gov/Home"
+      max_depth: 1
+    - url: "https://pittsburghpa.gov/finance/operating-budget"
+      max_depth: 1  # Grabs the 2025 budget info and related executive summaries
+    - url: "https://www.visitpittsburgh.com/"
+      max_depth: 2  # Depth 2 needed to reach specific neighborhood/attraction guides from the homepage
+    - url: "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Taxes/Tax-Forms"
+      max_depth: 1
+
+pittsburgh_life: # NEW CATEGORY
+  output_subdir: "pittsburgh_life"
+  sites:
+    - url: "https://www.discovertheburgh.com/"
+      max_depth: 2  # Needs depth 2 to get from homepage -> neighborhoods -> specific guides
+    - url: "https://nextpittsburgh.com/"
+      max_depth: 1  # Grabs front page articles (tech, startup, local dev)
+    - url: "https://pittsburghparks.org/"
+      max_depth: 2  # Grabs specific park histories and trail details
+    - url: "https://www.kennywood.com/"
+      max_depth: 1  # Kennywood history
+
+infrastructure_history: # NEW CATEGORY
+  output_subdir: "infrastructure_history"
+  sites:
+    - url: "https://www.rideprt.org/"
+      max_depth: 1  # Grabs basic schedules and rider info
+    - url: "https://www.brooklineconnection.com/history/Gallery.html"
+      max_depth: 1  # Incredibly dense local history pages linked directly from this index
+
+music_culture:
+  output_subdir: "music_culture"
+  sites:
+    - url: "https://pittsburghsymphony.org/"
+      max_depth: 1  # Changed to 1 to get "About" and current season pages
+    - url: "https://www.pittsburghopera.org/"
+      max_depth: 1
+    - url: "https://trustarts.org/"
+      max_depth: 1
+    - url: "https://carnegiemuseums.org/"
+      max_depth: 1
+    - url: "https://www.heinzhistorycenter.org/"
+      max_depth: 1
+    - url: "https://www.thefrickpittsburgh.org/"
+      max_depth: 1  # Changed to 1 to grab exhibition details
+    #NEW SITES
+    - url: "https://mattress.org/"
+      max_depth: 1  # Grabs artist info, about page, and definitions
+    - url: "https://clementemuseum.com/"
+      max_depth: 1  # For hours, tour info, and social handles
+    - url: "https://randy.land/"
+      max_depth: 1  # For address and Randy Gilson history
+    - url: "https://awaacc.org/"
+      max_depth: 1  # For rental steps, board members, and events
+    - url: "https://www.pbt.org/"
+      max_depth: 1  # Pittsburgh Ballet Theatre 2026 schedules and repertory
+
+food:
+  output_subdir: "food"
+  sites:
+    - url: "https://www.picklesburgh.com/"
+      max_depth: 1  # Usually a single-page or shallow site; depth 1 is safer to avoid looping
+    - url: "https://pghtacofest.com/"
+      max_depth: 1
+    - url: "https://pittsburghrestaurantweek.com/"
+      max_depth: 1
+    - url: "https://littleitalydays.com/"
+      max_depth: 1
+    - url: "https://www.bananasplitfest.com/"
+      max_depth: 1
+    - url: "https://www.pittsburghmagazine.com/here-are-the-25-best-restaurants-in-pittsburgh/"
+      max_depth: 0
+
+sports:
+  output_subdir: "sports"
+  sites:
+    # ESPN — clean HTML, current schedules and rosters
+    - url: "https://www.espn.com/mlb/team/schedule/_/name/pit/pittsburgh-pirates"
+      max_depth: 0
+    - url: "https://www.espn.com/nfl/team/schedule/_/name/pit/pittsburgh-steelers"
+      max_depth: 0
+    - url: "https://www.espn.com/nhl/team/schedule/_/name/pit/pittsburgh-penguins"
+      max_depth: 0
+    # Official sites — team history and venue pages
+    - url: "https://www.mlb.com/pirates"
+      max_depth: 1  # Changed to 1 to grab roster and PNC Park info
+    - url: "https://www.steelers.com/"
+      max_depth: 1
+    - url: "https://www.nhl.com/penguins"
+      max_depth: 1
+    
+  #NEW SITES
+    # Collegiate & Minor League Sports
+    - url: "https://pittsburghpanthers.com/"
+      max_depth: 1  # Pitt athletics schedules and Division 1 info
+    - url: "https://www.riverhounds.com/"
+      max_depth: 1  # Pro soccer team info
+    - url: "https://pittsburghpassion.com/"
+      max_depth: 1  # Women's full-contact football info
+    - url: "https://pvgp.org/"
+      max_depth: 1  # Pittsburgh Vintage Grand Prix charities and course lengths
+      
+    # Historical Sports Data (Stathead / Reference networks are best for this)
+    - url: "https://www.pro-football-reference.com/teams/pit/"
+      max_depth: 1  # Super Bowl counts, coaching history, historical rosters
+    - url: "https://www.hockey-reference.com/teams/PIT/"
+      max_depth: 1  # Franchise point records, defensemen stats
+    - url: "https://www.sportspittsburgh.com/"
+      max_depth: 1  # Sports history, championships, and notable events
+
+britannica:
+  output_subdir: "britannica"
+  sites:
+    - url: "https://www.britannica.com/place/Pittsburgh"
+      max_depth: 0
+
+upitt:
+  output_subdir: "upitt"
+  sites:
+    - url: "https://www.pitt.edu/about"
+      max_depth: 1  # History, founding dates, campus landmarks
+    - url: "https://calendar.pitt.edu/"
+      max_depth: 1  # For exact semester dates/events
+
+venues:
+  output_subdir: "venues"
+  sites:
+    - url: "https://www.ppgpaintsarena.com/"
+      max_depth: 1  # Arena capacities, exact concert dates
+    - url: "https://promowestlive.com/our-venues/stage-ae"
+      max_depth: 1  # Stage AE indoor/outdoor capacities
+    - url: "https://www.peterseneventscenter.com/"
+      max_depth: 1  # Pitt basketball and concert venue

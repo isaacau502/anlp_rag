@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/senator-john-heinz-history-center",
+  "domain": "visitpittsburgh.com",
+  "title": "Senator John Heinz History Center",
+  "scraped_date": "2026-02-24",
+  "content": "Senator John Heinz History Center\nThe Heinz History Center is Pennsylvania’s largest history museum where you can see Smithsonian artifacts daily throughout six floors of engaging exhibitions, perfect for visitors of all ages.\nAmenities\n- Charged Parking\n- Gift Shop\n- Group Rates Available\n- Motorcoach Parking\n- Parking Available\nThreshold360 Virtual Tour\nMeeting Spaces\nCampbell Gallery\n- Occupancy: 60 - 100\n- Area: 960 square feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 70 |\n| Banquet | 60 |\n| Reception | 100 |\nGreat Room\n- Occupancy: 250 - 400\n- Area: 5,800 square feet\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 250 |\n| Reception | 400 |\nLibrary Reading Room\n- Occupancy: 150 - 225\n- Area: 2,400 square feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 180 |\n| Banquet | 150 |\n| Reception | 225 |\nSebastian Mueller Center\n- Occupancy: 400 - 1000\n- Area: 6,144 square feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 600 |\n| Banquet | 400 |\n| Reception | 1000 |\nU.S. Steel Foundation Boardroom\n- Occupancy: 30 - 40\n- Area: 680 square feet\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 30 |\n| Reception | 40 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 70\nBanquet | 60\nReception | 100",
+    "Configuration | Occupancy\nBanquet | 250\nReception | 400",
+    "Configuration | Occupancy\nTheater | 180\nBanquet | 150\nReception | 225",
+    "Configuration | Occupancy\nTheater | 600\nBanquet | 400\nReception | 1000",
+    "Configuration | Occupancy\nBanquet | 30\nReception | 40"
+  ]
+}

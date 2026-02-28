@@ -1,0 +1,10 @@
+{
+  "source_url": "https://events.cmu.edu/event/28199-libraries-workshop-working-with-command-line-and",
+  "domain": "events.cmu.edu",
+  "title": "Libraries Workshop: Working with Command Line and Collaborating with Git Session 5: [Git] Collaborating on GitHub / CMU Events Calendar",
+  "scraped_date": "2026-02-24",
+  "content": "February 24, 2026\nLibraries Workshop: Working with Command Line and Collaborating with Git Session 5: [Git] Collaborating on GitHub\nNoon - 1 p.m.\nWean Hall, Sorrells Library Den\nIn this interactive workshop series, you will build a mental model of how files and folders are organized on computer systems, learn to navigate files and directories on your computer through the Unix Shell command line, and use shell scripting to help you enhance workflows and save time by automating repetitive tasks.\nYou will also learn the basic concepts of version control and how to use Git to track changes and resolve conflicts. In addition, a basic workflow for collaborating on GitHub will be introduced, along with best practices and tips on how to collaborate more effectively.\nNote: this is a hands-on workshop. A laptop computer (not tablet) is required to follow along. Setup instructions will be sent out by email if you do not already have Unix Shell and Git installed.",
+  "tables": [
+    "S un day | M on day | T ue sday | W ed nesday | T hu rsday | F ri day | S at urday\n1 | 2 | 3 | 4 | 5 | 6 | 7\n8 | 9 | 10 | 11 | 12 | 13 | 14\n15 | 16 | 17 | 18 | 19 | 20 | 21\n22 | 23 | 24 | 25 | 26 | 27 | 28"
+  ]
+}

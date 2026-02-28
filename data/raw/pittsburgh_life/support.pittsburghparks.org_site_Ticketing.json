@@ -1,0 +1,10 @@
+{
+  "source_url": "https://support.pittsburghparks.org/site/Ticketing?view=Tickets&id=111402",
+  "domain": "support.pittsburghparks.org",
+  "title": "Pittsburgh Parks Conservancy",
+  "scraped_date": "2026-02-24",
+  "content": "* = Required Fields\nError: Invalid user registration. Please correct the following error(s):\nPrice\nAvailable\nLimit\nQuantity\nTotal\n\"Free\" tickets cost $0.00, of which $0.00 is tax deductible.",
+  "tables": [
+    "Price |  | Available | Limit | Quantity | Total\n$0.00 | Free \"Free\" tickets cost $0.00, of which $0.00 is tax deductible. | No Limit | No Limit |  | $0.00\nTotal Tickets: | 0 | $0.00"
+  ]
+}

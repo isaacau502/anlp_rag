@@ -1,0 +1,11 @@
+{
+  "source_url": "https://www.nhl.com/penguins/fans/pensgear",
+  "domain": "nhl.com",
+  "title": "Pens Gear",
+  "scraped_date": "2026-02-24",
+  "content": "PPG Paints Arena Main Team Store\n1001 Fifth Avenue\nPittsburgh, PA 15219\n412.553.8553\nThe PensGear main team store in PPG Paints Arena is open Monday through Friday (10 AM - 3 PM) and during all Penguins home games. On weekday game days, the store will stay open until the lobby is cleared before doors open. The store is only open during game days on the weekends. Open store times will vary based on game time.\nThe 4,000 square foot store is stocked with the latest Penguins merchandise featuring brands such as Adidas, New Era, 47 Brand, and more! Many items are designs exclusively for PensGear, making our stores a one-of-a-kind shopping experience. Other locations are open throughout the arena during games.\nThe main team store is located inside the Highmark Gate entrance, which is along Centre Avenue near Epiphany Church and the intersection with Washington Place. For directions and parking information, click here.",
+  "tables": [
+    "Monday | 10:00 AM-3:00 PM\nTuesday | 10:00 AM-3:00 PM\nWednesday | 10:00 AM-3:00 PM\nThursday | 10:00 AM-3:00 PM\nFriday | 10:00 AM-3:00 PM\nSaturday | Game days only (varies based on game time)\nSunday | Game days only (varies based on game time)\nDay | Time",
+    "Monday | 11 AM-7 PM\nTuesday | 11 AM-7 PM\nWednesday | 11 AM-7 PM\nThursday | 11 AM-7 PM\nFriday | 11 AM-7 PM\nSaturday | 9 AM-5 PM\nSunday | 11 AM-4 PM\nDay | Time"
+  ]
+}

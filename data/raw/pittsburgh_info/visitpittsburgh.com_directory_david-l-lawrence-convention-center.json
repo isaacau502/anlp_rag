@@ -1,0 +1,21 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/david-l-lawrence-convention-center",
+  "domain": "visitpittsburgh.com",
+  "title": "David L. Lawrence Convention Center",
+  "scraped_date": "2026-02-24",
+  "content": "David L. Lawrence Convention Center\nLocated in the heart of Downtown Pittsburgh, the stunning, environmentally friendly Center features 313,000 sq. ft. of exhibit space, 53 meeting rooms and a 31,000-sq.-ft. ballroom.\nMeeting Spaces\n301\n- Occupancy: 72 - 170\n- Area: 1,566 square feet\n- Height: 14 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 170 |\n| Classroom | 72 |\n| Banquet | 80 |\nHall A\n- Occupancy: 3740 - 9360\n- Area: 109,000 square feet\n- Height: 125 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 9360 |\n| Classroom | 3740 |\n| Banquet | 6360 |\nHall A/B\n- Occupancy: 6840 - 16920\n- Area: 191,500 square feet\n- Height: 125 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 16920 |\n| Classroom | 6840 |\n| Banquet | 11710 |\nHall A/B/C\n- Occupancy: 8580 - 20570\n- Area: 236,900 square feet\n- Height: 125 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 20570 |\n| Classroom | 8580 |\n| Banquet | 14480 |\nHall B\n- Occupancy: 3100 - 7560\n- Area: 82,450 square feet\n- Height: 125 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 7560 |\n| Classroom | 3100 |\n| Banquet | 5350 |\nHall B/C\n- Occupancy: 4840 - 11380\n- Area: 127,600 square feet\n- Height: 125 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 11380 |\n| Classroom | 4840 |\n| Banquet | 8720 |\nHall C\n- Occupancy: 1614 - 3900\n- Area: 45,100 square feet\n- Height: 125 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 3900 |\n| Classroom | 1614 |\n| Banquet | 3770 |\nSpirit of Pittsburgh Ballroom (A)\n- Occupancy: 774 - 1880\n- Area: 16,244 square feet\n- Height: 32 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 1880 |\n| Classroom | 774 |\n| Banquet | 1080 |\nSpirit of Pittsburgh Ballroom (A/B/C)\n- Occupancy: 1530 - 3840\n- Area: 33,058 square feet\n- Height: 32 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 3840 |\n| Classroom | 1530 |\n| Banquet | 2280 |\nSpirit of Pittsburgh Ballroom (B)\n- Occupancy: 380 - 962\n- Area: 8,299 square feet\n- Height: 32 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 962 |\n| Classroom | 380 |\n| Banquet | 480 |\nSpirit of Pittsburgh Ballroom (B/C)\n- Occupancy: 774 - 1880\n- Area: 16,814 square feet\n- Height: 32 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 1880 |\n| Classroom | 774 |\n| Banquet | 1080 |\nSpirit of Pittsburgh Ballroom (C)\n- Occupancy: 360 - 866\n- Area: 8,515 square feet\n- Height: 32 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 866 |\n| Classroom | 360 |\n| Banquet | 540 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 170\nClassroom | 72\nBanquet | 80",
+    "Configuration | Occupancy\nTheater | 9360\nClassroom | 3740\nBanquet | 6360",
+    "Configuration | Occupancy\nTheater | 16920\nClassroom | 6840\nBanquet | 11710",
+    "Configuration | Occupancy\nTheater | 20570\nClassroom | 8580\nBanquet | 14480",
+    "Configuration | Occupancy\nTheater | 7560\nClassroom | 3100\nBanquet | 5350",
+    "Configuration | Occupancy\nTheater | 11380\nClassroom | 4840\nBanquet | 8720",
+    "Configuration | Occupancy\nTheater | 3900\nClassroom | 1614\nBanquet | 3770",
+    "Configuration | Occupancy\nTheater | 1880\nClassroom | 774\nBanquet | 1080",
+    "Configuration | Occupancy\nTheater | 3840\nClassroom | 1530\nBanquet | 2280",
+    "Configuration | Occupancy\nTheater | 962\nClassroom | 380\nBanquet | 480",
+    "Configuration | Occupancy\nTheater | 1880\nClassroom | 774\nBanquet | 1080",
+    "Configuration | Occupancy\nTheater | 866\nClassroom | 360\nBanquet | 540"
+  ]
+}

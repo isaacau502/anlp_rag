@@ -1,0 +1,15 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/fairmont-pittsburgh",
+  "domain": "visitpittsburgh.com",
+  "title": "Fairmont Pittsburgh",
+  "scraped_date": "2026-02-24",
+  "content": "Fairmont Pittsburgh\nLocated in the heart of Downtown Pittsburgh, Fairmont Pittsburgh is the city's first LEED® Gold certified hotel. The contemporary Four Diamond property is home to the award-winning Floor 2 restaurant and newly expanded Health Club & Spa at Fairmont Pittsburgh. One hundred and eight-five elegant guest rooms and suites offer floor-to-ceiling views and lavish amenities. Whether traveling for business or pleasure, guests will experience unparalleled service and the ultimate in luxury at Fairmont Pittsburgh.\nDetails\nGuest Rooms: 185Average Room Rate: $219-$4000\nAmenities\n- Charged Parking\n- Fitness Center\n- Motorcoach Parking\n- Parking Available\n- Valet Parking\n- Pets Allowed\n- Restaurant\nThreshold360 Virtual Tour\nMeeting Spaces\nGrand Ballroom\n- Occupancy: 224 - 1000\n- Area: 5,474 square feet\n- Height: 17 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 600 |\n| Classroom | 224 |\n| Banquet | 450 |\n| Reception | 1000 |\nGrand Ballroom - North\n- Occupancy: 102 - 500\n- Area: 2,500 square feet\n- Height: 178 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 275 |\n| Classroom | 102 |\n| Banquet | 200 |\n| Reception | 500 |\nGrand Ballroom - South\n- Occupancy: 106 - 500\n- Area: 2,615 square feet\n- Height: 17 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 285 |\n| Classroom | 106 |\n| Banquet | 180 |\n| Reception | 500 |\nKnox\n- Occupancy: 27 - 75\n- Area: 682 square feet\n- Height: 96 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 60 |\n| Classroom | 27 |\n| Banquet | 40 |\n| Reception | 75 |\nRyan's Court\n- Occupancy: 24 - 55\n- Area: 556 square feet\n- Height: 9 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 55 |\n| Classroom | 24 |\n| Banquet | 30 |\n| Reception | 50 |\nYeager\n- Occupancy: 27 - 75\n- Area: 572 square feet\n- Height: 96 feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 58 |\n| Classroom | 27 |\n| Banquet | 40 |\n| Reception | 75 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 600\nClassroom | 224\nBanquet | 450\nReception | 1000",
+    "Configuration | Occupancy\nTheater | 275\nClassroom | 102\nBanquet | 200\nReception | 500",
+    "Configuration | Occupancy\nTheater | 285\nClassroom | 106\nBanquet | 180\nReception | 500",
+    "Configuration | Occupancy\nTheater | 60\nClassroom | 27\nBanquet | 40\nReception | 75",
+    "Configuration | Occupancy\nTheater | 55\nClassroom | 24\nBanquet | 30\nReception | 50",
+    "Configuration | Occupancy\nTheater | 58\nClassroom | 27\nBanquet | 40\nReception | 75"
+  ]
+}

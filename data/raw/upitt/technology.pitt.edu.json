@@ -1,0 +1,10 @@
+{
+  "source_url": "https://www.technology.pitt.edu",
+  "domain": "technology.pitt.edu",
+  "title": "Information Technology",
+  "scraped_date": "2026-02-27",
+  "content": "Stay Safe Online\nDuo Multifactor Authentication\nOnly approve a Duo prompt you initiated by actively logging into a service. If you receive a Duo prompt you weren’t expecting, tap Deny to reject it and report it.\nIf You See Something, Say Something\nGot an email you suspect is a scam? Click nothing, then let us know so we can stop it in its tracks. Attach the message to a new email and send it to phish@pitt.edu.\nPitt Password Manager (LastPass)\nPitt Password Manager creates strong, unique passwords and remembers them—so you don’t have to. It will also fill in passwords for you when you’re online.",
+  "tables": [
+    "Pitt Email | \nPittNet Wired Network | Operational\nPittNet Wi-Fi | Operational\nVoice Services / Telecommunications | \nStudent Information System (PeopleSoft) | \nEnterprise Active Directory | Operational"
+  ]
+}

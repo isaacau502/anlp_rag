@@ -1,0 +1,7 @@
+.env
+test/
+evaluation/results/
+evaluation/*.py
+system_outputs/
+answers/
+scripts/

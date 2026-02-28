@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/ac-hotel-pittsburgh-downtown",
+  "domain": "visitpittsburgh.com",
+  "title": "AC Hotel Pittsburgh Downtown",
+  "scraped_date": "2026-02-24",
+  "content": "AC Hotel Pittsburgh Downtown\nThe AC Hotel by Marriott is bringing a new way to hotel to the Pittsburgh market. Conveniently located next to the David L. Lawrence Convention Center and right in the heart of Pittsburgh's Strip District, which is sure to provide great restaurants and nightlife. In addition to our great location, the hotel offers 134 guest rooms while featuring great views of the cityscape as well as river views. The hotel also features on-site parking, a 24-hour fitness center and 2,000 square feet of meeting space. AC Hotel also offers Level 7 Bar & Lounge featuring views from the 7th floor where you can enjoy a specialty cocktail along with small plates.\nDetails\nGuest Rooms: 134Average Room Rate: $289\nAmenities\n- ADA Accessible\n- Business Center\n- Charged Parking\n- Fitness Center\n- Free Wifi\n- Meeting Facilities\n- Parking Available\n- Valet Parking\n- Restaurant\n- 100% Smoke Free\nThreshold360 Virtual Tour\nMeeting Spaces\nBarcelona\n- Occupancy: 22 - 50\n- Area: 624 sf\n- Height: 16 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 50 |\n| Classroom | 35 |\n| Conference | 24 |\n| U-Shape | 24 |\n| Reception | 50 |\n| Banquet | 50 |\nConcord Boardroom\n- Occupancy: 10 - 10\n- Area: 320 sf\n- Height: 10 sf\n| Configuration | Occupancy |\n|---|---|\n| Conference | 10 |\nFlex Space\n- Occupancy: 22 - 50\n- Area: 624 sf\n- Height: 16 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 50 |\n| Classroom | 35 |\n| Conference | 24 |\n| U-Shape | 22 |\n| Reception | 50 |\n| Banquet | 40 |\nMadrid\n- Occupancy: 26 - 60\n- Area: 720 sf\n- Height: 10 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 60 |\n| Classroom | 35 |\n| Conference | 28 |\n| U-Shape | 26 |\n| Banquet | 50 |\n| Reception | 60 |\nSeville\n- Occupancy: 22 - 50\n- Area: 624 sf\n- Height: 16 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 50 |\n| Classroom | 35 |\n| Conference | 24 |\n| U-Shape | 22 |\n| Reception | 50 |\n| Banquet | 40 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 50\nClassroom | 35\nConference | 24\nU-Shape | 24\nReception | 50\nBanquet | 50",
+    "Configuration | Occupancy\nConference | 10",
+    "Configuration | Occupancy\nTheater | 50\nClassroom | 35\nConference | 24\nU-Shape | 22\nReception | 50\nBanquet | 40",
+    "Configuration | Occupancy\nTheater | 60\nClassroom | 35\nConference | 28\nU-Shape | 26\nBanquet | 50\nReception | 60",
+    "Configuration | Occupancy\nTheater | 50\nClassroom | 35\nConference | 24\nU-Shape | 22\nReception | 50\nBanquet | 40"
+  ]
+}

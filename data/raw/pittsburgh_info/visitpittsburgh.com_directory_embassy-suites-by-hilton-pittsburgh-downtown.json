@@ -1,0 +1,16 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/embassy-suites-by-hilton-pittsburgh-downtown",
+  "domain": "visitpittsburgh.com",
+  "title": "Embassy Suites by Hilton Pittsburgh Downtown",
+  "scraped_date": "2026-02-24",
+  "content": "Embassy Suites by Hilton Pittsburgh Downtown\nThe Embassy Suites by Hilton Pittsburgh-Downtown is centrally located in the heart of Downtown Pittsburgh and is situated on the top 11 floors of the historic Henry W. Oliver Building. In addition to our free made-to-order daily breakfast and complimentary nightly Evening Reception, the hotel offers 225 suites all equipped with a bedroom, living room, work station, microwaves, mini-refrigerators and 42 inch HDTVs. The Embassy Suites by Hilton Pittsburgh-Downtown feature a 25th floor sky lobby with registration, bar, restaurant, indoor pool/health club and business center while offering sweeping views of Downtown Pittsburgh.\nDetails\nGuest Rooms: 225Average Room Rate: $259\nAmenities\n- ADA Accessible\n- Breakfast Included\n- Business Center\n- Charged Parking\n- Fitness Center\n- Indoor Swimming Pool\n- Meeting Facilities\n- Parking Available\n- Valet Parking\n- Restaurant\n- Room Service\n- 100% Smoke Free\nThreshold360 Virtual Tour\nMeeting Spaces\nBrooks Executive Board Room\n- Occupancy: 2 - 10\n- Area: 306 sf\n- Height: 13 sf\nChemistry Communications Conference Room\n- Occupancy: 10 - 30\n- Area: 587 sf\n- Height: 13 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 30 |\n| Classroom | 30 |\n| Banquet | 40 |\n| Reception | 30 |\nGrant Junior Ballroom\n- Occupancy: 30 - 150\n- Area: 1,999 sf\n- Height: 13 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 80 |\n| Classroom | 50 |\n| Banquet | 80 |\n| Reception | 150 |\nGrant Pre-function\n- Occupancy: 40 - 100\n- Area: 1,032 sf\n- Height: 13 sf\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 40 |\n| Reception | 100 |\nHeinz Meeting Room\n- Occupancy: 20 - 80\n- Area: 888 sf\n- Height: 13 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 80 |\n| Classroom | 45 |\n| Banquet | 50 |\n| Reception | 100 |\nOliver Ballroom\n- Occupancy: 35 - 300\n- Area: 2,684 sf\n- Height: 13 sf\n| Configuration | Occupancy |\n|---|---|\n| Theater | 200 |\n| Classroom | 150 |\n| Banquet | 200 |\n| Reception | 300 |\nOliver Pre-Function\n- Occupancy: 75 - 225\n- Area: 2,104 sf\n- Height: 13 sf\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 150 |\n| Reception | 225 |\nSecond Floor Prefunction\n- Area: 2,592 sf\n- Height: 13 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 350 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 30\nClassroom | 30\nBanquet | 40\nReception | 30",
+    "Configuration | Occupancy\nTheater | 80\nClassroom | 50\nBanquet | 80\nReception | 150",
+    "Configuration | Occupancy\nBanquet | 40\nReception | 100",
+    "Configuration | Occupancy\nTheater | 80\nClassroom | 45\nBanquet | 50\nReception | 100",
+    "Configuration | Occupancy\nTheater | 200\nClassroom | 150\nBanquet | 200\nReception | 300",
+    "Configuration | Occupancy\nBanquet | 150\nReception | 225",
+    "Configuration | Occupancy\nReception | 350"
+  ]
+}

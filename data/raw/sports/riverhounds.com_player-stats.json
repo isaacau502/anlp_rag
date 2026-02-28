@@ -1,0 +1,8 @@
+{
+  "source_url": "https://www.riverhounds.com/player-stats",
+  "domain": "riverhounds.com",
+  "title": "Player Stats",
+  "scraped_date": "2026-02-27",
+  "content": "General – GP: Games Played, MP: Minutes Played | Distribution – P: Passes, PA: Passing Accuracy, LP: Long Passes, LP%: Long Passing Success Rate, F: Forward Passes, L: Passes to Left, PAOp%: Passing Accuracy in Opponent’s half, A: Assists, C: Crosses, CA: Crossing Accuracy | Attack – S: Shots (excludes blocked shots), SOnT: Shots on Target, G: Goals | Defense – Cl: Clearances, B: Blocks, INT: Interceptions, T: Tackles, TW: Tackles Won, D: Duels, DW: Duels Won, AD: Aerial Duels, ADW: Aerial Duels Won | Discipline – YC: Yellow Cards, RC: Red Cards, FW: Fouls Won, FC: Fouls Conceded | Goalkeeping – SF: Shots Faced, SAV: Saves, CS: Clean Sheets, Ca: Catches, Cl: Clearances",
+  "tables": []
+}

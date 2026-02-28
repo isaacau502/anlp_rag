@@ -1,0 +1,21 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/doubletree-by-hilton-washington-meadow-lands-casino-area",
+  "domain": "visitpittsburgh.com",
+  "title": "DoubleTree by Hilton Washington Meadow Lands Casino Area",
+  "scraped_date": "2026-02-24",
+  "content": "DoubleTree by Hilton Washington Meadow Lands Casino Area\nNewly renovated full-service hotel with 140 guest rooms and 12,000 square feet of flexible meeting space. Located 30 minutes from Downtown Pittsburgh. Adjacent to the Meadows Casino and Tanger Outlets.\nDetails\nGuest Rooms: 140Amenities\n- Fitness Center\n- Free Wifi\n- Indoor Swimming Pool\n- Parking Available\n- Pets Allowed\n- Restaurant\nMeeting Spaces\nBoardroom 2\n- Area: 247 sf\n| Configuration | Occupancy |\n|---|---|\n| Classroom | 15 |\n| Theater | 25 |\nBoardroom 3\n- Area: 247 sf\n| Configuration | Occupancy |\n|---|---|\n| Classroom | 15 |\n| Theater | 25 |\nBoardroom 4\n- Area: 247 sf\n| Configuration | Occupancy |\n|---|---|\n| Classroom | 15 |\n| Theater | 25 |\nFireside Room\n- Area: 2,112 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 180 |\n| Classroom | 100 |\n| Theater | 250 |\nGallery A\n- Area: 1,152 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 90 |\n| Classroom | 75 |\nGallery B\n- Area: 2,304 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 250 |\n| Classroom | 150 |\n| Theater | 350 |\nGallery C\n- Area: 1,152 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 90 |\n| Classroom | 75 |\n| Theater | 150 |\nGallery D\n- Area: 576 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 40 |\n| Classroom | 35 |\n| Theater | 75 |\nGallery E\n- Area: 576 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 40 |\n| Classroom | 35 |\n| Theater | 75 |\nGrand Ballroom\n- Area: 5,760 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 550 |\n| Theater | 400 |\n| Classroom | 400 |\nJefferson\n- Area: 520 sf\n| Configuration | Occupancy |\n|---|---|\n| Classroom | 35 |\n| Theater | 80 |\n| Reception | 40 |\nJunior Ballroom\n- Area: 3,542 sf\n| Configuration | Occupancy |\n|---|---|\n| Reception | 200 |\n| Classroom | 150 |\n| Theater | 300 |",
+  "tables": [
+    "Configuration | Occupancy\nClassroom | 15\nTheater | 25",
+    "Configuration | Occupancy\nClassroom | 15\nTheater | 25",
+    "Configuration | Occupancy\nClassroom | 15\nTheater | 25",
+    "Configuration | Occupancy\nReception | 180\nClassroom | 100\nTheater | 250",
+    "Configuration | Occupancy\nReception | 90\nClassroom | 75",
+    "Configuration | Occupancy\nReception | 250\nClassroom | 150\nTheater | 350",
+    "Configuration | Occupancy\nReception | 90\nClassroom | 75\nTheater | 150",
+    "Configuration | Occupancy\nReception | 40\nClassroom | 35\nTheater | 75",
+    "Configuration | Occupancy\nReception | 40\nClassroom | 35\nTheater | 75",
+    "Configuration | Occupancy\nReception | 550\nTheater | 400\nClassroom | 400",
+    "Configuration | Occupancy\nClassroom | 35\nTheater | 80\nReception | 40",
+    "Configuration | Occupancy\nReception | 200\nClassroom | 150\nTheater | 300"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source_url": "https://www.riverhounds.com/hounds-in-the-community",
+  "domain": "riverhounds.com",
+  "title": "Hounds in the Community",
+  "scraped_date": "2026-02-27",
+  "content": "https://securepubads.g.doubleclick.net/tag/js/gpt.js\nwindow.googletag = window.googletag || {cmd: []};\ngoogletag.cmd.push(function() {\ngoogletag.defineSlot(‘/282480843/Championship-Team-Ad-Network’, [320, 50], ‘div-gpt-ad-1616162626754-0’).addService(googletag.pubads());\ngoogletag.pubads().enableSingleRequest();\ngoogletag.enableServices();\n});\ngoogletag.cmd.push(function() { googletag.display(‘div-gpt-ad-1616162626754-0’); });\nPittsburgh Riverhounds SC in the Pittsburgh Community\nThe Pittsburgh Riverhounds organization is proud to be an active part of the Pittsburgh community, both on and off the field. From school visits and youth programs to local festivals, fundraisers, and neighborhood events, we’re committed to giving back and making a positive impact throughout the region we call home.\nCheck out some of our most recent community appearances below to see how the Hounds are connecting with fans, families, and organizations across Pittsburgh!\nIf you’re interested in having the Riverhounds or AMO at your upcoming event, please reach out to Daymond Kovaly at Dkovaly@highmarkstadium.com for more information and availability!",
+  "tables": []
+}

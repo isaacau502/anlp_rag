@@ -1,0 +1,21 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/kamin-science-center",
+  "domain": "visitpittsburgh.com",
+  "title": "Kamin Science Center",
+  "scraped_date": "2026-02-24",
+  "content": "Kamin Science Center\nLocated just minutes from downtown Pittsburgh on the North Shore, Kamin Science Center offers five floors of interactive exhibits guaranteed to wow visitors of all ages. Soar to distant galaxies in Buhl Planetarium and explore outer space in the new exhibition Mars: The Next Giant Leap®. Take a tour of western Pennsylvania's history in the world-renowned Miniature Railroad & Village®. Come aboard USS Requin (SS 481), a real submarine moored in the Ohio River. Learn about Pennsylvania's waterways in H2Oh!, and get a closer look at some of the state's native species. See real preserved human organs and learn about the amazing biology of the human body. All included with General Admission! Add on a movie in the Rangos Giant Cinema and transport to another world with amazing 4K clarity on a Giant Screen and 44 surround-sound speakers. The sights and sounds of will leave you feeling like you are there. Plan your visit to Pittsburgh's family destination for interactive experiences in science and technology today to ignite your curiosity! Easy parking!\nAmenities\n- ADA Accessible\n- Charged Parking\n- Gift Shop\n- Group Rates Available\n- Motorcoach Parking\n- Parking Available\nThreshold360 Virtual Tour\nMeeting Spaces\nBuhl Planetarium\n- Occupancy: 40 - 120\n| Configuration | Occupancy |\n|---|---|\n| Theater | 120 |\n| Banquet | 40 |\nClassrooms\n- Occupancy: 35 - 70\n| Configuration | Occupancy |\n|---|---|\n| Classroom | 70 |\nCovestro Galley\n- Occupancy: 40 - 40\n| Configuration | Occupancy |\n|---|---|\n| Reception | 40 |\nGrable Atrium\n- Occupancy: 200 - 200\n| Configuration | Occupancy |\n|---|---|\n| Reception | 200 |\nLittle Learners, Energy Zone & Bricksburgh\n- Occupancy: 120 - 200\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 120 |\n| Reception | 200 |\nMars: The Next Giant Leap® Exhibition & Miniature\n- Occupancy: 50 - 250\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 50 |\n| Reception | 250 |\nPointView Hall\n- Occupancy: 230 - 500\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 300 |\n| Reception | 500 |\nRangos Giant Cinema & Lobby\n- Occupancy: 50 - 200\n| Configuration | Occupancy |\n|---|---|\n| Theater | 200 |\n| Reception | 100 |\n| Banquet | 50 |\nRiverView Café & Outdoor Patio\n- Occupancy: 200 - 300\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 200 |\n| Reception | 300 |\n| Theater | 250 |\nScience Stage\n- Occupancy: 300 - 300\n| Configuration | Occupancy |\n|---|---|\n| Theater | 300 |\nSportsWorks\n- Occupancy: 50 - 120\n| Configuration | Occupancy |\n|---|---|\n| Reception | 120 |\n| Banquet | 50 |\nWorks Theater\n- Occupancy: 50 - 100\n| Configuration | Occupancy |\n|---|---|\n| Banquet | 50 |\n| Reception | 100 |\n| Theater | 100 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 120\nBanquet | 40",
+    "Configuration | Occupancy\nClassroom | 70",
+    "Configuration | Occupancy\nReception | 40",
+    "Configuration | Occupancy\nReception | 200",
+    "Configuration | Occupancy\nBanquet | 120\nReception | 200",
+    "Configuration | Occupancy\nBanquet | 50\nReception | 250",
+    "Configuration | Occupancy\nBanquet | 300\nReception | 500",
+    "Configuration | Occupancy\nTheater | 200\nReception | 100\nBanquet | 50",
+    "Configuration | Occupancy\nBanquet | 200\nReception | 300\nTheater | 250",
+    "Configuration | Occupancy\nTheater | 300",
+    "Configuration | Occupancy\nReception | 120\nBanquet | 50",
+    "Configuration | Occupancy\nBanquet | 50\nReception | 100\nTheater | 100"
+  ]
+}

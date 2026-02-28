@@ -1,0 +1,11 @@
+{
+  "source_url": "https://www.visitpittsburgh.com/directory/byham-theater",
+  "domain": "visitpittsburgh.com",
+  "title": "Byham Theater",
+  "scraped_date": "2026-02-24",
+  "content": "Byham Theater\nThis intimate, rococo-appointed theater seats an audience of 1,302 and hosts events for smaller and mid-size performing arts groups. Tours and private rentals available. Operated by the Pittsburgh Cultural Trust.\nAmenities\n- ADA Accessible\nThreshold360 Virtual Tour\nMeeting Spaces\nByham Auditorium\n- Occupancy: 1300 - 1300\n| Configuration | Occupancy |\n|---|---|\n| Theater | 1300 |\nCherub Lobby\n- Occupancy: 125 - 1500\n- Area: 2,000 square feet\n| Configuration | Occupancy |\n|---|---|\n| Theater | 1500 |\n| Banquet | 125 |\n| Reception | 200 |",
+  "tables": [
+    "Configuration | Occupancy\nTheater | 1300",
+    "Configuration | Occupancy\nTheater | 1500\nBanquet | 125\nReception | 200"
+  ]
+}

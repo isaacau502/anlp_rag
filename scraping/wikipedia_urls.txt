@@ -1,0 +1,10 @@
+# Wikipedia URLs for RAG corpus (one per line)
+https://en.wikipedia.org/wiki/Pittsburgh
+https://en.wikipedia.org/wiki/History_of_Pittsburgh
+https://en.wikipedia.org/wiki/Carnegie_Mellon_University
+https://en.wikipedia.org/wiki/Pittsburgh_Pirates
+https://en.wikipedia.org/wiki/Pittsburgh_Steelers
+https://en.wikipedia.org/wiki/Pittsburgh_Penguins
+https://en.wikipedia.org/wiki/Pittsburgh_Symphony_Orchestra
+https://en.wikipedia.org/wiki/Carnegie_Museum_of_Natural_History
+https://en.wikipedia.org/wiki/Phipps_Conservatory_and_Botanical_Gardens

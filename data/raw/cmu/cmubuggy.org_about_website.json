@@ -1,0 +1,8 @@
+{
+  "source_url": "https://cmubuggy.org/about/website",
+  "domain": "cmubuggy.org",
+  "title": "This Website",
+  "scraped_date": "2026-02-24",
+  "content": "cmubuggy.org was first launched in October of 2008. The majority of the original code and design were by Sam Swift (samswift@cmubuggy.org). Adam McCue and Scott Ziolko helped considerably with data structure and population of the history section. Refinements were made in an un-managed and as-needed basis for 2+ years.\nThe first major overhaul of the site was “completed” just in time for raceday 2011. This version of the site was committed to a github repository in the summer of 2011 to allow greater community involvement in coding the site. Please, if you’re reading this, do not hesitate to get involved.\nIn 2022, Jeremy Tuttle and Rob Siemborski completed an update to the records we keep in our history database and a rewrite of the code to display it. Additionally, Madison Scott and Rob Siemborski streamlined large portions of the rest of the site so it is easier to maintain over the long term.\nWe’re always happy to take pull requests for updates and fixes on Github. The github issue tracker is also the best place to point out bugs and suggest improvements or new features.\nThe site is built around a number of 3rd party platforms and tools. Each has been super useful in making this website as useful as it is to buggy fans so they deserve some recognition:\n- News: /news and much of our other text content runs WordPress\n- Image Hosting on SmugMug\n- Legacy Image Gallery: /gallery ran gallery3\n- Video Hosting on YouTube\n- Auction Bidding hosted by 32 auctions",
+  "tables": []
+}
