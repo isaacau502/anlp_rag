@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "1",
+    "question": "On what date was the Roberto Clemente Bridge first lit with architectural lighting?"
+  },
+  {
+    "id": "2",
+    "question": "What is Pitt's most notable building?"
+  },
+  {
+    "id": "3",
+    "question": "What colors do Pittsburgh sports teams share?"
+  },
+  {
+    "id": "4",
+    "question": "When did the first IBM computer arrive on campus?"
+  },
+  {
+    "id": "5",
+    "question": "What is Lawrenceville's primary zip code?"
+  },
+  {
+    "id": "6",
+    "question": "What is Pittsburgh's Earned Income Tax revenue?"
+  },
+  {
+    "id": "7",
+    "question": "How many photographic negatives does Carnegie hold?"
+  },
+  {
+    "id": "8",
+    "question": "What year did the Jack Rabbit roller coaster open at Kennywood?"
+  },
+  {
+    "id": "9",
+    "question": "How many Downtown Pittsburgh restaurants exist?"
+  },
+  {
+    "id": "10",
+    "question": "What year did George Westinghouse build his first factory in the Strip District?"
+  },
+  {
+    "id": "11",
+    "question": "What is the height rise of the Duquesne Incline in feet?"
+  },
+  {
+    "id": "12",
+    "question": "In what year was the School of Computer Science established at Carnegie Mellon University?"
+  },
+  {
+    "id": "13",
+    "question": "What were the Steelers originally called?"
+  },
+  {
+    "id": "14",
+    "question": "In what year was the Frick Environmental Center opened to the public?"
+  },
+  {
+    "id": "15",
+    "question": "What NFL team plays in Pittsburgh?"
+  },
+  {
+    "id": "16",
+    "question": "What is Pittsburgh's NHL team?"
+  },
+  {
+    "id": "17",
+    "question": "How many schools and colleges does CMU have?"
+  },
+  {
+    "id": "18",
+    "question": "On what date did Phipps Conservatory open to the public?"
+  },
+  {
+    "id": "19",
+    "question": "How many display rooms did Phipps Conservatory originally have when it opened?"
+  },
+  {
+    "id": "20",
+    "question": "How many wholesale produce dealers were in the Strip District in the 1950s?"
+  },
+  {
+    "id": "21",
+    "question": "Who founded Carnegie Technical Schools?"
+  },
+  {
+    "id": "22",
+    "question": "What year was the Pittsburgh Academy chartered?"
+  },
+  {
+    "id": "23",
+    "question": "What company built the current Roberto Clemente Bridge?"
+  },
+  {
+    "id": "24",
+    "question": "\"In what year did the Boulevard of the Allies open, providing a direct link from Squirrel Hill to downtown Pittsburgh?\""
+  },
+  {
+    "id": "25",
+    "question": "How many firefighters are budgeted in Pittsburgh?"
+  },
+  {
+    "id": "26",
+    "question": "What is Pittsburgh's 2025 operating budget?"
+  },
+  {
+    "id": "27",
+    "question": "How many bridges does Pittsburgh have?"
+  },
+  {
+    "id": "28",
+    "question": "How many stories is Cathedral of Learning?"
+  },
+  {
+    "id": "29",
+    "question": "What is the income threshold below which employees are exempt from Pittsburgh's Local Services Tax in 2025?"
+  },
+  {
+    "id": "30",
+    "question": "What is the address of Randyland in Pittsburgh?"
+  },
+  {
+    "id": "31",
+    "question": "What was the original cost to raise funds to repair and reopen the Duquesne Incline in 1963?"
+  },
+  {
+    "id": "32",
+    "question": "What year was Pittsburgh incorporated as a city?"
+  },
+  {
+    "id": "33",
+    "question": "What is budgeted for total salaries in Pittsburgh?"
+  },
+  {
+    "id": "34",
+    "question": "How many theater performances occur annually?"
+  },
+  {
+    "id": "35",
+    "question": "What is Pittsburgh's real estate tax rate?"
+  },
+  {
+    "id": "36",
+    "question": "What was Pittsburgh known as by 1850?"
+  },
+  {
+    "id": "37",
+    "question": "What year did Pittsburgh suffer its worst flood?"
+  },
+  {
+    "id": "38",
+    "question": "What's the minimum income for Pittsburgh's LST exemption?"
+  },
+  {
+    "id": "39",
+    "question": "In what year was the Roberto Clemente Bridge added to the National Register of Historic Places?"
+  },
+  {
+    "id": "40",
+    "question": "What street is the City-County Building on?"
+  },
+  {
+    "id": "41",
+    "question": "What is Pittsburgh's non-emergency number?"
+  },
+  {
+    "id": "42",
+    "question": "How many Super Bowls have the Steelers won?"
+  },
+  {
+    "id": "43",
+    "question": "How many City Council members are in Pittsburgh?"
+  },
+  {
+    "id": "44",
+    "question": "When is third quarter Payroll Tax due in Pittsburgh?"
+  },
+  {
+    "id": "45",
+    "question": "What is Pittsburgh's debt service amount?"
+  },
+  {
+    "id": "46",
+    "question": "What arena do the Penguins play in?"
+  },
+  {
+    "id": "47",
+    "question": "What year did CMU's Computer Science Department receive a $5 million grant from the Richard K. Mellon Foundation to formally establish the department?"
+  },
+  {
+    "id": "48",
+    "question": "On what date did Frick Park officially open to the public?"
+  },
+  {
+    "id": "49",
+    "question": "What county is Pittsburgh the seat of?"
+  },
+  {
+    "id": "50",
+    "question": "When did the Pittsburgh Steelers win their sixth Super Bowl Championship?"
+  },
+  {
+    "id": "51",
+    "question": "When was Fort Pitt built?"
+  },
+  {
+    "id": "52",
+    "question": "What year did it become Carnegie Mellon University?"
+  },
+  {
+    "id": "53",
+    "question": "When is first quarter LST due in Pittsburgh?"
+  },
+  {
+    "id": "54",
+    "question": "What's the returned check fee in Pittsburgh?"
+  },
+  {
+    "id": "55",
+    "question": "When is fourth quarter Payroll Tax due in Pittsburgh?"
+  },
+  {
+    "id": "56",
+    "question": "What is Pittsburgh's Payroll Preparation Tax rate?"
+  },
+  {
+    "id": "57",
+    "question": "When was Carnegie Mellon founded?"
+  },
+  {
+    "id": "58",
+    "question": "What year did the Steelers change their name?"
+  },
+  {
+    "id": "59",
+    "question": "What's Pittsburgh's tax compliance phone number?"
+  },
+  {
+    "id": "60",
+    "question": "What river do the Allegheny and Monongahela form?"
+  },
+  {
+    "id": "61",
+    "question": "When is fourth quarter LST due in Pittsburgh?"
+  },
+  {
+    "id": "62",
+    "question": "In what year did Kennywood purchase Idlewild amusement park?"
+  },
+  {
+    "id": "63",
+    "question": "What year did Acrisure Stadium open?"
+  },
+  {
+    "id": "64",
+    "question": "What is the length of the Monongahela River in miles?"
+  },
+  {
+    "id": "65",
+    "question": "What is Pittsburgh's nickname related to steel?"
+  },
+  {
+    "id": "66",
+    "question": "What year did Randyland's creator Randy Gilson purchase the property at 1501 Arch Street?"
+  },
+  {
+    "id": "67",
+    "question": "When was Pittsburgh incorporated as a city?"
+  },
+  {
+    "id": "68",
+    "question": "What is Pittsburgh's 2025 capital budget?"
+  },
+  {
+    "id": "69",
+    "question": "What Grammy-winning orchestra performs in Pittsburgh?"
+  },
+  {
+    "id": "70",
+    "question": "What Eastern European food is Pittsburgh famous for?"
+  },
+  {
+    "id": "71",
+    "question": "What is Pittsburgh's largest revenue source?"
+  },
+  {
+    "id": "72",
+    "question": "Who was Pittsburgh named for?"
+  },
+  {
+    "id": "73",
+    "question": "What is the area in sq. miles of Strip District?"
+  },
+  {
+    "id": "74",
+    "question": "What is Pittsburgh's MLB team called?"
+  },
+  {
+    "id": "75",
+    "question": "What was Pittsburgh's 2020 population?"
+  },
+  {
+    "id": "76",
+    "question": "What is the exact length of the CMU Buggy race course in miles?"
+  },
+  {
+    "id": "77",
+    "question": "How many EMS employees are budgeted in Pittsburgh?"
+  },
+  {
+    "id": "78",
+    "question": "How many departments are in Pittsburgh's budget?"
+  },
+  {
+    "id": "79",
+    "question": "When did the Great Fire of Pittsburgh occur?"
+  },
+  {
+    "id": "80",
+    "question": "What chapter governs Pittsburgh's Local Services Tax?"
+  },
+  {
+    "id": "81",
+    "question": "What was the original name in 1900?"
+  },
+  {
+    "id": "82",
+    "question": "Who founded the Pittsburgh Steelers?"
+  },
+  {
+    "id": "83",
+    "question": "When were the Pennsylvania Canal and Portage Railroad completed?"
+  },
+  {
+    "id": "84",
+    "question": "How many feet long is the Strip District Produce Terminal building?"
+  },
+  {
+    "id": "85",
+    "question": "What museum features Roberto Clemente memorabilia?"
+  },
+  {
+    "id": "86",
+    "question": "Who was Pittsburgh named after?"
+  },
+  {
+    "id": "87",
+    "question": "When was the University of Pittsburgh chartered?"
+  },
+  {
+    "id": "88",
+    "question": "What festival features 300+ bands in Pittsburgh?"
+  },
+  {
+    "id": "89",
+    "question": "What is Pittsburgh's police overtime budget?"
+  },
+  {
+    "id": "90",
+    "question": "How many members serve on Pittsburgh City Council?"
+  },
+  {
+    "id": "91",
+    "question": "What neighborhood does Mayor Gainey live in?"
+  },
+  {
+    "id": "92",
+    "question": "What is Pittsburgh's population according to 2020 census?"
+  },
+  {
+    "id": "93",
+    "question": "Who expelled the French in 1758?"
+  },
+  {
+    "id": "94",
+    "question": "When does Pittsburgh host the NFL Draft?"
+  },
+  {
+    "id": "95",
+    "question": "What is Pittsburgh's pension and OPEB budget?"
+  },
+  {
+    "id": "96",
+    "question": "What rivers form the Ohio River in Pittsburgh?"
+  },
+  {
+    "id": "97",
+    "question": "What was the original name of the land that became Frick Park?"
+  },
+  {
+    "id": "98",
+    "question": "What year was Pittsburgh incorporated as a borough?"
+  },
+  {
+    "id": "99",
+    "question": "What festival is named number one in Pittsburgh?"
+  },
+  {
+    "id": "100",
+    "question": "What is the length of the Duquesne Incline in feet?"
+  },
+  {
+    "id": "101",
+    "question": "Where is the Orwell film playing in October?"
+  },
+  {
+    "id": "102",
+    "question": "How old do you need to be to volunteer with the PSO in the default case?"
+  },
+  {
+    "id": "103",
+    "question": "In what year did old residents of Pittsburgh and Western PA establish a society to help preserve local history?"
+  },
+  {
+    "id": "104",
+    "question": "How much does it cost to attend the Heinz History Center with a student ID?"
+  },
+  {
+    "id": "105",
+    "question": "What is the phone number of the PSO box office?"
+  },
+  {
+    "id": "106",
+    "question": "\"The oldest car of what make (brand) is located at Pittsburgh's \"\"People Museum\"\"?\""
+  },
+  {
+    "id": "107",
+    "question": "How much money did the Carnegie Museum's raise in the Building the Future Campaign"
+  },
+  {
+    "id": "108",
+    "question": "\"Artifacts from what famous TV set are displayed at Pittsburgh's \"\"People Museum\"\"?\""
+  },
+  {
+    "id": "109",
+    "question": "Who financed the Heinz Architectural Center at its launch?"
+  },
+  {
+    "id": "110",
+    "question": "What is the last day of the Noises Off show?"
+  },
+  {
+    "id": "111",
+    "question": "Who was the International Classical Music award's artist of the year in 2018?"
+  },
+  {
+    "id": "112",
+    "question": "What are the Frick's café hours?"
+  },
+  {
+    "id": "113",
+    "question": "What is the first step for renting the AWAACC?"
+  },
+  {
+    "id": "114",
+    "question": "Where do Pittsburgh Opera staging rehearsals take place?"
+  },
+  {
+    "id": "115",
+    "question": "What is the street aderess of the Carnegie Museum of Art?"
+  },
+  {
+    "id": "116",
+    "question": "Who is the chair of the board for the Frick?"
+  },
+  {
+    "id": "117",
+    "question": "In which neighborhood was Pittsburgh's planetarium originally located?"
+  },
+  {
+    "id": "118",
+    "question": "What is the title of the individual who wins Picklesburgh's pickle juice drinking competition?"
+  },
+  {
+    "id": "119",
+    "question": "What is the combined indoor and outdoor capacity of the two largest spaces at Stage AE?"
+  },
+  {
+    "id": "120",
+    "question": "What type of dinosaur fossil was the first added to the Carnegie Museum's collection?"
+  },
+  {
+    "id": "121",
+    "question": "Does the Pittsburgh Cultural Trust provides its employees with preferred tickets for certain events?"
+  },
+  {
+    "id": "122",
+    "question": "\"On a typical day at the Frick, when are the Clayton Tours available?\""
+  },
+  {
+    "id": "123",
+    "question": "\"What organization did the Pittsburgh Post Gazette laud as \"\"the single greatest creative force in Pittsburgh because of its spirit of reinvention\"\"?\""
+  },
+  {
+    "id": "124",
+    "question": "Is there a strict dress code at the Pittsburgh Opera?"
+  },
+  {
+    "id": "125",
+    "question": "In what year was Dinosaur Hall unveiled?"
+  },
+  {
+    "id": "126",
+    "question": "Artists from which country exhibited their work at Mattress Factory despite denial of the artists' entry into the  U.S?"
+  },
+  {
+    "id": "127",
+    "question": "What is America's number one history museum?"
+  },
+  {
+    "id": "128",
+    "question": "What is the starting price for a children's ticket to one of the Pittsburgh Opera's mainstage shows?"
+  },
+  {
+    "id": "129",
+    "question": "What is the phone number for the Kamin Science Center's special events team?"
+  },
+  {
+    "id": "130",
+    "question": "What is the square footage of the George R. White opera studio?"
+  },
+  {
+    "id": "131",
+    "question": "What is the age cutoff for free tickets at the Heinz History Center?"
+  },
+  {
+    "id": "132",
+    "question": "The Warhol museum contains approximately how many paintings?"
+  },
+  {
+    "id": "133",
+    "question": "How to find the Carnegie Museum of Art on youtube (username)?"
+  },
+  {
+    "id": "134",
+    "question": "In what year did Carnegie Museum's most ambitious period of growth begin?"
+  },
+  {
+    "id": "135",
+    "question": "Who was chosen to lead the Pittsburgh orchestra in 1898?"
+  },
+  {
+    "id": "136",
+    "question": "When was Mattress Factory founded?"
+  },
+  {
+    "id": "137",
+    "question": "Which symphony was President and CEO Tourangeau at before coming to Pittsburgh?"
+  },
+  {
+    "id": "138",
+    "question": "When did Roberto Clemente join the Pittsburgh Pirates?"
+  },
+  {
+    "id": "139",
+    "question": "What's the Heinz history center's Instragram handle?"
+  },
+  {
+    "id": "140",
+    "question": "What is Guidestar's rating for the Pittsburgh Opera?"
+  },
+  {
+    "id": "141",
+    "question": "\"What is the street address of Pittsburgh's \"\"People Museum\"\"?\""
+  },
+  {
+    "id": "142",
+    "question": "Which type of Pittsburgh Opera ticket pass gives one unlimited access to the opera at a low monthly fee?"
+  },
+  {
+    "id": "143",
+    "question": "Who to contact to discuss issues of Rights and Reproduction regarding images from the Warhol collection?"
+  },
+  {
+    "id": "144",
+    "question": "How many blocks does the Pop District span on Pittsburgh's North Shore?"
+  },
+  {
+    "id": "145",
+    "question": "Does Pittsburgh's Detre Library & Archives hold more periodicals or maps?"
+  },
+  {
+    "id": "146",
+    "question": "Who should I contact to ask about auditions to join the Chorus for the 2026-27 season of the Pittsburgh Opera?"
+  },
+  {
+    "id": "147",
+    "question": "Which Pittsburgh concert venue is located next to Acrisure Stadium?"
+  },
+  {
+    "id": "148",
+    "question": "In what neighborhood is the Clemenete museum located?"
+  },
+  {
+    "id": "149",
+    "question": "How many households does the Carnegie magazine reach?"
+  },
+  {
+    "id": "150",
+    "question": "What did the Historical Society of Pittsburgh celebrate in 1908?"
+  },
+  {
+    "id": "151",
+    "question": "What is the maximum bag size allowed into Pittsburgh Cultural Trust events?"
+  },
+  {
+    "id": "152",
+    "question": "In what month will Chorus auditions take place for the Pittsburgh Opera's 2026-27 season?"
+  },
+  {
+    "id": "153",
+    "question": "How to find the Carnegie Museum of Art on instagram (username)?"
+  },
+  {
+    "id": "154",
+    "question": "\"What band performs at Roxian Theatre on March 20, 2026?\""
+  },
+  {
+    "id": "155",
+    "question": "How many contrabassoonists are in the pittsburgh orchestra?"
+  },
+  {
+    "id": "156",
+    "question": "How tall was dinosaur fossil was the first added to the Carnegie Museum's collection?"
+  },
+  {
+    "id": "157",
+    "question": "Which is the most comprehensive single-artist museum in the world?"
+  },
+  {
+    "id": "158",
+    "question": "What is a supernumerary?"
+  },
+  {
+    "id": "159",
+    "question": "What NFL Films documentary is screening at the Kamin Science Center's Rangos Giant Cinema in the lead-up to the 2026 NFL Draft?"
+  },
+  {
+    "id": "160",
+    "question": "Which biblically-related production does Pittsburgh Opera rent out?"
+  },
+  {
+    "id": "161",
+    "question": "\"Which of the following is not a real learning program associated with the Pittsburgh symphony orchestra? Side-by-Side, Schooltime, Play Your Heart Out, Fiddlesticks Musical Exploration\""
+  },
+  {
+    "id": "162",
+    "question": "Does the Clemente museum have walk-in hours?"
+  },
+  {
+    "id": "163",
+    "question": "What is the current name of the longest continually running series of classes for young artists in Pittsburgh?"
+  },
+  {
+    "id": "164",
+    "question": "\"\"\"Who is the conductor leading the Pittsburgh Symphony Orchestra concert \"\"\"\"The Rite of Spring\"\"\"\" at Heinz Hall on April 12 2026?\"\"\""
+  },
+  {
+    "id": "165",
+    "question": "\"\"\"Where is Charles \"\"\"\"Teenie\"\"\"\" Harris' Archive currently on exhibit?\"\"\""
+  },
+  {
+    "id": "166",
+    "question": "\"What is the Clemente Museum's instagram handle?\""
+  },
+  {
+    "id": "167",
+    "question": "In which neighborhood is the Pittsburgh Opera currently located?"
+  },
+  {
+    "id": "168",
+    "question": "What does 'Acupuncture' refer to in the context of the Pittsburgh skyline"
+  },
+  {
+    "id": "169",
+    "question": "What is Amanda Dunyak Gillen's role at The Frick?"
+  },
+  {
+    "id": "170",
+    "question": "Who opened the 'palace of culture' in 1895"
+  },
+  {
+    "id": "171",
+    "question": "Which Pittsburgh planetarium opened in 1939?"
+  },
+  {
+    "id": "172",
+    "question": "What North Shore venue hosts concerts?"
+  },
+  {
+    "id": "173",
+    "question": "\"How may photographs, prints, and negatives does the Detre Library & Archives have in its collection?\""
+  },
+  {
+    "id": "174",
+    "question": "The Warhol museum went through a major redesign in what year?"
+  },
+  {
+    "id": "175",
+    "question": "In what year did Warhol obtain his first film camera?"
+  },
+  {
+    "id": "176",
+    "question": "Who is the secretary officer on the Pittsburgh Cultural Trust Board of Trustees"
+  },
+  {
+    "id": "177",
+    "question": "Who is the current General Director of the Pittsburgh Opera?"
+  },
+  {
+    "id": "178",
+    "question": "How does the Mattress Factory define artistic quality?"
+  },
+  {
+    "id": "179",
+    "question": "What condition will cause the Kamin Science center to close on Sundays?"
+  },
+  {
+    "id": "180",
+    "question": "How can I get in touch with the PSO advertising team via email?"
+  },
+  {
+    "id": "181",
+    "question": "In what venue was the Pittsburgh Opera's first production?"
+  },
+  {
+    "id": "182",
+    "question": "In what year was the pop district in Pittsburgh launched?"
+  },
+  {
+    "id": "183",
+    "question": "What park is Pittsburgh's Fort Pitt Museum is located in?"
+  },
+  {
+    "id": "184",
+    "question": "What are the two types of space rentals available through the Pittsburgh Cultural Trust"
+  },
+  {
+    "id": "185",
+    "question": "What nickname was given to the first dinosaur fossil added to the Carnegie Museum's collection?"
+  },
+  {
+    "id": "186",
+    "question": "\"The famous pop art painting, \"\"Campbell's Soup Cans\"\", is on display in what Pittsburgh museum?\""
+  },
+  {
+    "id": "187",
+    "question": "Who is the Presient and CEO of the August Wilson African American Cultural Center?"
+  },
+  {
+    "id": "188",
+    "question": "On what ancestral lands does the Frick Pittsburgh occupy?"
+  },
+  {
+    "id": "189",
+    "question": "\"What are the co-captains for Steelers Style?\""
+  },
+  {
+    "id": "190",
+    "question": "Which Pittsburgh museum displays contemporary Jewish art?"
+  },
+  {
+    "id": "191",
+    "question": "\"Who is the conductor leading the Pittsburgh Symphony Orchestra concert \"\"\"\"The Rite of Spring\"\"\"\" at Heinz Hall on April 12 2026?\""
+  },
+  {
+    "id": "192",
+    "question": "In what year did ground break on construction of the August Wilson African American Cultural Center?"
+  },
+  {
+    "id": "193",
+    "question": "When was the Heinz Architectural Center created?"
+  },
+  {
+    "id": "194",
+    "question": "Polar World is the largest exhibit on what society?"
+  },
+  {
+    "id": "195",
+    "question": "The Heinz History Center is affiliated with which federal institution?"
+  },
+  {
+    "id": "196",
+    "question": "What is the longest-running exhibition of international art in North America?"
+  },
+  {
+    "id": "197",
+    "question": "In what neighborhood is Stage AE?"
+  },
+  {
+    "id": "198",
+    "question": "What time does the laser cutting 101 event at Kamin Science Center start on March 20 2026?"
+  },
+  {
+    "id": "199",
+    "question": "Who is the President of the Carnegie Museums?"
+  },
+  {
+    "id": "200",
+    "question": "When was Carnegie Museums' centennial?"
+  },
+  {
+    "id": "201",
+    "question": "How many Division I varsity teams does the University of Pittsburgh sponsor?"
+  },
+  {
+    "id": "202",
+    "question": "When did Highmark Stadium open?"
+  },
+  {
+    "id": "203",
+    "question": "\"What does the inverted \"\"Y\"\" on the Pittsburgh Pirates' City Connect uniform represent?\""
+  },
+  {
+    "id": "204",
+    "question": "\"What team will Pittsburgh Penguins play against on March 26, 2026?\""
+  },
+  {
+    "id": "205",
+    "question": "\"When do the Penguins host the Carolina Hurricanes on March 22, 2026?\""
+  },
+  {
+    "id": "206",
+    "question": "Who has been the Pittsburgh Penguins' public address announcer since 2009?"
+  },
+  {
+    "id": "207",
+    "question": "What day does Pitt Men's Soccer play against Duquesne in 2026?"
+  },
+  {
+    "id": "208",
+    "question": "In what year were the Pittsburgh Penguins ice hockey club established?"
+  },
+  {
+    "id": "209",
+    "question": "What foundation did the Pittsburgh Steelers help establish with an initial contribution of $1 million to support brain injury research?"
+  },
+  {
+    "id": "210",
+    "question": "Which NFC East team will the Steelers visit in 2026?"
+  },
+  {
+    "id": "211",
+    "question": "Which 2026 Steelers opponent plays at Caesars Superdome?"
+  },
+  {
+    "id": "212",
+    "question": "\"Where are the home bouts for The Steel Hurtin‚The Steel Beamers, and the Blitzburgh Bombers held?\""
+  },
+  {
+    "id": "213",
+    "question": "Name three NCAA Division 1 universities in Pittsburgh."
+  },
+  {
+    "id": "214",
+    "question": "When will the Pittsburgh Steelers wear their 1933 Throwback Uniforms against the Green Bay Packers?"
+  },
+  {
+    "id": "215",
+    "question": "When was the Chuck Noll Foundation for Brain Injury Research launched by the Steelers?"
+  },
+  {
+    "id": "216",
+    "question": "When did PPG Paints Arena open?"
+  },
+  {
+    "id": "217",
+    "question": "When is the game between the Buffalo Sabres and Pittsburgh Penguins scheduled?"
+  },
+  {
+    "id": "218",
+    "question": "How many home run balls have splashed into the Allegheny River from PNC Park?"
+  },
+  {
+    "id": "219",
+    "question": "Which golf course in the Pittsburgh area has hosted the most U.S. Open championships?"
+  },
+  {
+    "id": "220",
+    "question": "Which exhibit at Kamin Science Center features replicas of fictional robots that inspired real-world creations?"
+  },
+  {
+    "id": "221",
+    "question": "How much money have the proceeds from the Terrible Towel helped raise for the school in Coraopolis?"
+  },
+  {
+    "id": "222",
+    "question": "What is the name of the Pittsburgh Penguins' AHL affiliate team?"
+  },
+  {
+    "id": "223",
+    "question": "Which Pittsburgh team competes in the Ultimate Frisbee Association?"
+  },
+  {
+    "id": "224",
+    "question": "What are the official colors of the Pittsburgh Steelers?"
+  },
+  {
+    "id": "225",
+    "question": "\"What sport is Pitt hosting on March 25, 2026?\""
+  },
+  {
+    "id": "226",
+    "question": "Who holds the Pittsburgh Penguins franchise record for most points scored by a defenseman?"
+  },
+  {
+    "id": "227",
+    "question": "When will the Pittsburgh Penguins relaunch their Hall of Fame?"
+  },
+  {
+    "id": "228",
+    "question": "How many times have the Pittsburgh Pirates won the World Series?"
+  },
+  {
+    "id": "229",
+    "question": "Who was hired as the Pittsburgh Steelers head coach in 1969?"
+  },
+  {
+    "id": "230",
+    "question": "When was Mike Sullivan named head coach of the Pittsburgh Penguins?"
+  },
+  {
+    "id": "231",
+    "question": "When was the Roberto Clemente statue dedicated outside PNC Park?"
+  },
+  {
+    "id": "232",
+    "question": "What do the colors in the Pittsburgh Steelers logo represent?"
+  },
+  {
+    "id": "233",
+    "question": "Which Major League Baseball team built a screen at Forbes Field in 1930?"
+  },
+  {
+    "id": "234",
+    "question": "What is the name of the baseball park in Pittsburgh known for its spectacular view of the Downtown skyline?"
+  },
+  {
+    "id": "235",
+    "question": "Who created the Terrible Towel and in what year?"
+  },
+  {
+    "id": "236",
+    "question": "What was the home venue for the Pittsburgh Maulers in 1984?"
+  },
+  {
+    "id": "237",
+    "question": "How many games are the Penguins scheduled to play in April 2026?"
+  },
+  {
+    "id": "238",
+    "question": "What is the address of the Pittsburgh Penguins' arena?"
+  },
+  {
+    "id": "239",
+    "question": "Name one NCAA Division 1 university located in Pittsburgh."
+  },
+  {
+    "id": "240",
+    "question": "What are the traditional colors for Pittsburgh sports teams?"
+  },
+  {
+    "id": "241",
+    "question": "What is the nickname of the Pittsburgh Steelers?"
+  },
+  {
+    "id": "242",
+    "question": "What was the first home ballpark of the Pittsburgh Pirates?"
+  },
+  {
+    "id": "243",
+    "question": "What is the seating capacity of Acrisure Stadium?"
+  },
+  {
+    "id": "244",
+    "question": "Which stadium is home to the University of Pittsburgh Panthers football team?"
+  },
+  {
+    "id": "245",
+    "question": "When did the Pittsburgh Pirates return to the postseason after a 20-season losing record?"
+  },
+  {
+    "id": "246",
+    "question": "Who holds the Pittsburgh Penguins franchise record for the most points scored by a defenseman?"
+  },
+  {
+    "id": "247",
+    "question": "When did the Pittsburgh Steelers play their first playoff game in franchise history?"
+  },
+  {
+    "id": "248",
+    "question": "What is the name of Pittsburgh’s professional soccer team?"
+  },
+  {
+    "id": "249",
+    "question": "Who founded the Pittsburgh Steelers and in what year?"
+  },
+  {
+    "id": "250",
+    "question": "When do the Penguins host the Dallas Stars in March 2026?"
+  },
+  {
+    "id": "251",
+    "question": "In what year did the Pittsburgh Pirates win their first World Series?"
+  },
+  {
+    "id": "252",
+    "question": "When is the Penguins' traditional Thanksgiving Eve game in 2026?"
+  },
+  {
+    "id": "253",
+    "question": "At what date do the Pittsburgh Penguins play the St. Louis Blues in April 2026?"
+  },
+  {
+    "id": "254",
+    "question": "\"At what time does Pitt softball play Boston College on March 20, 2026?\""
+  },
+  {
+    "id": "255",
+    "question": "\"Which NHL team is based in Pittsburgh, Pennsylvania?\""
+  },
+  {
+    "id": "256",
+    "question": "\"Are the Penguins playing at home or away on April 9, 2026?\""
+  },
+  {
+    "id": "257",
+    "question": "When did the Pittsburgh Pirates leave Forbes Field?"
+  },
+  {
+    "id": "258",
+    "question": "Who is the manager of the Pittsburgh Pirates?"
+  },
+  {
+    "id": "259",
+    "question": "Who replaced Mike Lange as the Pittsburgh Penguins radio play-by-play announcer after his retirement in the 2021 off-season?"
+  },
+  {
+    "id": "260",
+    "question": "What team will the Penguins face in Stockholm for the Global Series?"
+  },
+  {
+    "id": "261",
+    "question": "When did the Pittsburgh Pirates return to the postseason after a 20-season losing streak?"
+  },
+  {
+    "id": "262",
+    "question": "When did Acrisure Stadium open?"
+  },
+  {
+    "id": "263",
+    "question": "What is the capacity of PPG Paints Arena?"
+  },
+  {
+    "id": "264",
+    "question": "Which architectural firm designed Acrisure Stadium?"
+  },
+  {
+    "id": "265",
+    "question": "When is the Pittsburgh Penguins game against the Dallas Stars scheduled?"
+  },
+  {
+    "id": "266",
+    "question": "Which stadium is the Steelers game against the Houston Texans in 2026?"
+  },
+  {
+    "id": "267",
+    "question": "Who became Co-Director of Mattress Factory in 2008?"
+  },
+  {
+    "id": "268",
+    "question": "Where is the Pittsburgh Penguins' home arena located?"
+  },
+  {
+    "id": "269",
+    "question": "How many Super Bowl championships have the Pittsburgh Steelers won?"
+  },
+  {
+    "id": "270",
+    "question": "What is the home stadium of the Pittsburgh Steelers football team?"
+  },
+  {
+    "id": "271",
+    "question": "Which Steelers player has been named to the Pro Bowl the most times?"
+  },
+  {
+    "id": "272",
+    "question": "What song is played during the fourth quarter when the Steelers need a big stop?"
+  },
+  {
+    "id": "273",
+    "question": "\"When was the nickname \"\"Pirates\"\" first acknowledged on the Pittsburgh baseball team's uniforms?\""
+  },
+  {
+    "id": "274",
+    "question": "When did the Pittsburgh Pirates move into Forbes Field?"
+  },
+  {
+    "id": "275",
+    "question": "When did the Pittsburgh Pirates play their final game at Three Rivers Stadium?"
+  },
+  {
+    "id": "276",
+    "question": "\"Who narrates the NFL Films documentary 'The Football Town' screening at the Kamin Science Center in 2026?\""
+  },
+  {
+    "id": "277",
+    "question": "What is the address of PNC Park where the Pittsburgh Pirates play?"
+  },
+  {
+    "id": "278",
+    "question": "\"Where will the Steelers play the Baltimore Ravens on the road in 2026?\""
+  },
+  {
+    "id": "279",
+    "question": "What color is Pittsburgh Steelers' 1933 pants?"
+  },
+  {
+    "id": "280",
+    "question": "\"Who originally wrote and recorded the Steelers fight song \"\"Here We Go\"\"?\""
+  },
+  {
+    "id": "281",
+    "question": "When was the Pittsburgh Passion women's full-contact football team formed?"
+  },
+  {
+    "id": "282",
+    "question": "Who will be the Pittsburgh Steelers’ head coach for the 2026 season?"
+  },
+  {
+    "id": "283",
+    "question": "Who designed PNC Park?"
+  },
+  {
+    "id": "284",
+    "question": "Who holds the Pittsburgh Pirates' career record for most home runs?"
+  },
+  {
+    "id": "285",
+    "question": "Who is the Pittsburgh Pirates broadcaster known for the phrase “Raise The Jolly Roger”?"
+  },
+  {
+    "id": "286",
+    "question": "When did the Pittsburgh Pirates adopt their current black and gold color scheme?"
+  },
+  {
+    "id": "287",
+    "question": "\"Where will the Pittsburgh Penguins play on April 11, 2026?\""
+  },
+  {
+    "id": "288",
+    "question": "What is the Steelers' strength of schedule ranking for 2026?"
+  },
+  {
+    "id": "289",
+    "question": "What are the hours of operation for the Steelers Hall of Honor Museum?"
+  },
+  {
+    "id": "290",
+    "question": "How many World Series championships have the Pittsburgh Pirates won?"
+  },
+  {
+    "id": "291",
+    "question": "When did the Pittsburgh Steelers move into Heinz Field?"
+  },
+  {
+    "id": "292",
+    "question": "When did the Steelers Hall of Honor Museum open?"
+  },
+  {
+    "id": "293",
+    "question": "Will Steelers play Jacksonville Jaguars at home or on the road?"
+  },
+  {
+    "id": "294",
+    "question": "When were the Pittsburgh Steelers established?"
+  },
+  {
+    "id": "295",
+    "question": "Where is the Western Pennsylvania Sports Museum located?"
+  },
+  {
+    "id": "296",
+    "question": "\"What annual road race in Pittsburgh attracts nearly 10,000 athletes and has been ranked as a Top 20 Multi-Race Event by USA Track & Field's publication On The Roads?\""
+  },
+  {
+    "id": "297",
+    "question": "Which Pittsburgh museum is dedicated to model trains?"
+  },
+  {
+    "id": "298",
+    "question": "Where will the Steelers play the Cincinnati Bengals on the road in 2026?"
+  },
+  {
+    "id": "299",
+    "question": "Who succeeded Chuck Noll as head coach of the Pittsburgh Steelers in 1992?"
+  },
+  {
+    "id": "300",
+    "question": "Who replaced Steve Mears on the Pittsburgh Penguins radio booth in 2024?"
+  },
+  {
+    "id": "301",
+    "question": "Who is the music director of the Pittsburgh orchestra?"
+  },
+  {
+    "id": "302",
+    "question": "What is the name of the new four-acre civic space in Pittsburgh's Cultural District debuting during the 2026 NFL Draft?"
+  },
+  {
+    "id": "303",
+    "question": "How much has the Pittsburgh Vintage Grand Prix raised for charity since 1983?"
+  },
+  {
+    "id": "304",
+    "question": "What does 'Acupuncture' refer to in the context of the Pittsburgh skyline?"
+  },
+  {
+    "id": "305",
+    "question": "How many city blocks does Pittsburgh's Cultural District span?"
+  },
+  {
+    "id": "306",
+    "question": "Does the PSO offer any discounts for program handbook advertisers?"
+  },
+  {
+    "id": "307",
+    "question": "\"What celebration takes place at the Warhol and Carnegie Museums on October 31, 2026?\""
+  },
+  {
+    "id": "308",
+    "question": "What venue has a capacity of 2676 and hosts events in Pittsburgh?"
+  },
+  {
+    "id": "309",
+    "question": "\"What world premiere opera is being performed at the Bitz Opera Factory on March 6, 2026?\""
+  },
+  {
+    "id": "310",
+    "question": "\"On what dates does CMU Spring Break occur in Spring 2026?\""
+  },
+  {
+    "id": "311",
+    "question": "\"When does Pittsburgh Opera's Time to Act world premiere run in 2026?\""
+  },
+  {
+    "id": "312",
+    "question": "\"What is the length of the UPMC Schenley Oval circuit at the PVGP?\""
+  },
+  {
+    "id": "313",
+    "question": "What is the theme for Phipps Spring Flower Show 2026?"
+  },
+  {
+    "id": "314",
+    "question": "\"What musical runs at the Benedum Center from March 31 to April 5, 2026?\""
+  },
+  {
+    "id": "315",
+    "question": "\"What are the dates for Phipps Spring Flower Show: True Colors in 2026?\""
+  },
+  {
+    "id": "316",
+    "question": "\"What is Mark Godden's ballet featured in Pittsburgh Ballet Theatre's Spring Mix: Premieres (April 10-12, 2026)?\""
+  },
+  {
+    "id": "317",
+    "question": "\"What ballet does Pittsburgh Ballet Theatre perform at the Benedum Center on May 15-17, 2026?\""
+  },
+  {
+    "id": "318",
+    "question": "\"What open mic event happens on the first Monday of every month at 6-8 PM?\""
+  },
+  {
+    "id": "319",
+    "question": "Which of the following is not a real learning program associated witht he Pittsburgh symphony orchestra? Side-by-Side, Schooltime, Play Your Heart Out, Fiddlesticks Musical Exploration"
+  },
+  {
+    "id": "320",
+    "question": "\"What two charities does the Pittsburgh Vintage Grand Prix primarily support?\""
+  },
+  {
+    "id": "321",
+    "question": "\"What film score does the Pittsburgh Symphony Orchestra perform live at Heinz Hall on May 1-3, 2026?\""
+  },
+  {
+    "id": "322",
+    "question": "On what dates does CMU Spring Carnival take place in Spring 2026?"
+  },
+  {
+    "id": "323",
+    "question": "\"What musical runs from March 10-15, 2026 at the Benedum Center?\""
+  },
+  {
+    "id": "324",
+    "question": "\"When is CMU Commencement in Spring 2026?\""
+  },
+  {
+    "id": "325",
+    "question": "How many stages are dedicated to performances at the Pittsburgh Irish Festival?"
+  },
+  {
+    "id": "326",
+    "question": "\"What exhibit can you visit at Kamin Science Center that explores the red planet?\""
+  },
+  {
+    "id": "327",
+    "question": "What is the last day of CMU Spring 2026 Semester classes?"
+  },
+  {
+    "id": "328",
+    "question": "When does Pittsburgh Ballet Theatre perform The Nutcracker in 2026?"
+  },
+  {
+    "id": "329",
+    "question": "\"What is the name of the Cultural District Gallery Crawl event at the August Wilson African American Cultural Center on March 27, 2026?\""
+  },
+  {
+    "id": "330",
+    "question": "When does mini-4 begin at CMU in Spring 2026?"
+  },
+  {
+    "id": "331",
+    "question": "\"What is the price range for the First Night Friends VIP Experience at Highmark First Night Pittsburgh?\""
+  },
+  {
+    "id": "332",
+    "question": "\"What artist performs at Stage AE on March 22, 2026?\""
+  },
+  {
+    "id": "333",
+    "question": "\"What time does the Kamin Science Center 21+ Nights event start on March 13, 2026?\""
+  },
+  {
+    "id": "334",
+    "question": "\"What PSO concert program features Stravinsky's The Rite of Spring at Heinz Hall in April 2026?\""
+  },
+  {
+    "id": "335",
+    "question": "\"What venue hosts Patti LuPone on March 3, 2026?\""
+  },
+  {
+    "id": "336",
+    "question": "\"What Palenque dance performance takes place at August Wilson Cultural Center on March 28, 2026?\""
+  },
+  {
+    "id": "337",
+    "question": "\"When does Bruce Springsteen and the E Street Band perform in Pittsburgh in 2026?\""
+  },
+  {
+    "id": "338",
+    "question": "What opera does Pittsburgh Opera perform at the Benedum Center in late April/May 2026?"
+  },
+  {
+    "id": "339",
+    "question": "\"How much is parking at the Pittsburgh Irish Festival?\""
+  },
+  {
+    "id": "340",
+    "question": "When does Journey perform at PPG Paints Arena in 2026?"
+  },
+  {
+    "id": "341",
+    "question": "\"What band performs at Stage AE on April 8, 2026?\""
+  },
+  {
+    "id": "342",
+    "question": "\"When does Morgan Wallen perform in Pittsburgh in 2026?\""
+  },
+  {
+    "id": "343",
+    "question": "\"What is the theme for CMU's Spring Carnival 2026?\""
+  },
+  {
+    "id": "344",
+    "question": "What are the dates for Water for Elephants at the Benedum Center in Pittsburgh?"
+  },
+  {
+    "id": "345",
+    "question": "What type of meditation session occurs weekly on Thursdays from 5:05-5:40 PM?"
+  },
+  {
+    "id": "346",
+    "question": "What opera does Pittsburgh Opera present from Henry IV in April and May 2026?"
+  },
+  {
+    "id": "347",
+    "question": "\"Which team do the Pittsburgh Penguins host at PPG Paints Arena on March 31, 2026?\""
+  },
+  {
+    "id": "348",
+    "question": "\"When does the Pittsburgh Symphony Orchestra perform Beethoven's Eroica at Heinz Hall in 2026?\""
+  },
+  {
+    "id": "349",
+    "question": "What George Harrison tribute concert takes place at Carnegie of Homestead Music Hall in 2026?"
+  },
+  {
+    "id": "350",
+    "question": "Which annual edition of Highmark First Night Pittsburgh is held in 2026?"
+  },
+  {
+    "id": "351",
+    "question": "When does the Pittsburgh Symphony Orchestra perform Star Wars: The Empire Strikes Back in Concert?"
+  },
+  {
+    "id": "352",
+    "question": "\"What ballet does Pittsburgh Ballet Theatre present at the August Wilson Cultural Center on April 10-12, 2026?\""
+  },
+  {
+    "id": "353",
+    "question": "\"At what time does Morgan Freeman's Symphonic Blues Experience begin at Heinz Hall on March 21, 2026?\""
+  },
+  {
+    "id": "354",
+    "question": "\"What concert takes place at Petersen Events Center on March 26, 2026?\""
+  },
+  {
+    "id": "355",
+    "question": "\"When does Zara Larsson perform in Pittsburgh in 2026?\""
+  },
+  {
+    "id": "356",
+    "question": "\"Where does Texture Contemporary Ballet perform its 15th Anniversary Season finale, Eternal Beauty, on March 20-21, 2026?\""
+  },
+  {
+    "id": "357",
+    "question": "What Pittsburgh venue hosts Aaron Lewinter and the Fortune of Love every Friday in 2026?"
+  },
+  {
+    "id": "358",
+    "question": "\"What venue hosts Don Toliver's Octane Tour on May 23, 2026?\""
+  },
+  {
+    "id": "359",
+    "question": "On what specific dates does CMU Thanksgiving Break occur in Fall 2026?"
+  },
+  {
+    "id": "360",
+    "question": "\"What improv show runs at Arcade Comedy Theater through March 21, 2026, supporting Pittsburgh's vibrant improv scene?\""
+  },
+  {
+    "id": "361",
+    "question": "What is the minimum age to participate in the Great Race 10K?"
+  },
+  {
+    "id": "362",
+    "question": "Who served as the Pittsburgh Steelers radio color commentator for 35 seasons from 1970 to 2004?"
+  },
+  {
+    "id": "363",
+    "question": "Where is the Pittsburgh Irish Festival held?"
+  },
+  {
+    "id": "364",
+    "question": "\"What is the length of the PVGP Panther Hollow Hillclimb course?\""
+  },
+  {
+    "id": "365",
+    "question": "What Irish music session takes place on the first Monday of every month?"
+  },
+  {
+    "id": "366",
+    "question": "\"At what time does the Pittsburgh Penguins' Country Night game against the Dallas Stars begin on March 28, 2026?\""
+  },
+  {
+    "id": "367",
+    "question": "\"What Gilbert and Sullivan operetta is performed by Pittsburgh Savoyards in March 2026?\""
+  },
+  {
+    "id": "368",
+    "question": "\"Which team do the Pittsburgh Penguins play at PPG Paints Arena on March 31, 2026?\""
+  },
+  {
+    "id": "369",
+    "question": "\"What comedy show runs at Pittsburgh Improv starting April 17, 2026?\""
+  },
+  {
+    "id": "370",
+    "question": "What is the name of Nate Bargatze's 2026 comedy tour coming to PPG Paints Arena?"
+  },
+  {
+    "id": "371",
+    "question": "On what dates does the 2026 NFL Draft take place in Pittsburgh?"
+  },
+  {
+    "id": "372",
+    "question": "\"How many fans is the 2026 NFL Draft in Pittsburgh expected to draw?\""
+  },
+  {
+    "id": "373",
+    "question": "\"What is the name of the Phipps Conservatory Spring Flower Show in 2026?\""
+  },
+  {
+    "id": "374",
+    "question": "When does Pittsburgh Opera perform Falstaff in 2026?"
+  },
+  {
+    "id": "375",
+    "question": "\"How many Penguins home games are scheduled at PPG Paints Arena in March 2026?\""
+  },
+  {
+    "id": "376",
+    "question": "\"What venue will host the 2026 NFL Draft Theater and Main Stage in Pittsburgh?\""
+  },
+  {
+    "id": "377",
+    "question": "\"What comedian performs at Carnegie of Homestead Music Hall on April 17, 2026?\""
+  },
+  {
+    "id": "378",
+    "question": "What bridge will be closed to vehicle traffic and activated as a pedestrian fan corridor during the 2026 NFL Draft?"
+  },
+  {
+    "id": "379",
+    "question": "\"What David Lynch film screens in 4K UltraHD restoration at the Kamin Science Center on March 20, 2026?\""
+  },
+  {
+    "id": "380",
+    "question": "\"On what specific dates does Pittsburgh Opera perform Falstaff at the Benedum Center in 2026?\""
+  },
+  {
+    "id": "381",
+    "question": "When does David Spade perform at the Byham Theater in 2026?"
+  },
+  {
+    "id": "382",
+    "question": "\"When does Kelsey Cook perform at Pittsburgh Improv in 2026?\""
+  },
+  {
+    "id": "383",
+    "question": "\"How many days does the 2026 NFL Draft in Pittsburgh span?\""
+  },
+  {
+    "id": "384",
+    "question": "\"At what time does the Don Toliver Octane Tour begin at PPG Paints Arena on May 23, 2026?\""
+  },
+  {
+    "id": "385",
+    "question": "What fleet will provide river transportation between 2026 NFL Draft sites in Pittsburgh?"
+  },
+  {
+    "id": "386",
+    "question": "What venue hosts the Pittsburgh Savoyards' Spring 2026 production of The Grand Duke?"
+  },
+  {
+    "id": "387",
+    "question": "\"What themed night is designated for the Penguins' March 22, 2026 home game?\""
+  },
+  {
+    "id": "388",
+    "question": "\"Which team do the Pittsburgh Penguins host on April 4, 2026 at PPG Paints Arena?\""
+  },
+  {
+    "id": "389",
+    "question": "\"When does The Great Gatsby musical run at the Benedum Center in Pittsburgh?\""
+  },
+  {
+    "id": "390",
+    "question": "What Stravinsky work does the Pittsburgh Symphony Orchestra perform in April 2026?"
+  },
+  {
+    "id": "391",
+    "question": "What Beethoven symphony does the Pittsburgh Symphony Orchestra perform with conductor Daniele Rustioni in Spring 2026?"
+  },
+  {
+    "id": "392",
+    "question": "\"What theme does Pittsburgh Opera's May 9, 2026 Song Shop concert celebrate?\""
+  },
+  {
+    "id": "393",
+    "question": "\"What British band performs on the 'From The Pyre' tour in Pittsburgh in April 2026?\""
+  },
+  {
+    "id": "394",
+    "question": "What is the name of the 5K race taking place on the final day of the 2026 NFL Draft in Pittsburgh?"
+  },
+  {
+    "id": "395",
+    "question": "\"What Penguins-themed community night is held during the March 31, 2026 home game against Detroit?\""
+  },
+  {
+    "id": "396",
+    "question": "\"What three-day book lovers' event takes place in downtown Pittsburgh on May 22-24, 2026?\""
+  },
+  {
+    "id": "397",
+    "question": "\"What Tony Award-winning musical comedy plays at the Benedum Center from April 14-19, 2026?\""
+  },
+  {
+    "id": "398",
+    "question": "What team do the Pittsburgh Pirates face in their 2026 home opener at PNC Park on April 3?"
+  },
+  {
+    "id": "399",
+    "question": "\"What bobblehead is given away at the Pirates game on April 18, 2026?\""
+  },
+  {
+    "id": "400",
+    "question": "\"What new civic space will host the grand opening coinciding with the 2026 Dollar Bank Three Rivers Arts Festival on June 5-7 & 11-14?\""
+  }
+]

@@ -26,16 +26,11 @@ def parse_args():
 
 
 def clean_text(text: str) -> str:
-    """Collapse runs of whitespace into single spaces and strip."""
     return re.sub(r"\s+", " ", text).strip()
 
 
 def sentence_chunk(text: str, chunk_size: int, overlap: int) -> list[str]:
-    """Split *text* into word-bounded chunks using sentence boundaries.
-
-    Sentences longer than *chunk_size* words are emitted as their own chunk
-    rather than being dropped.
-    """
+    """Split text into word-bounded chunks at sentence boundaries."""
     sentences = sent_tokenize(text)
     chunks: list[str] = []
     current: list[str] = []
@@ -70,7 +65,7 @@ def sentence_chunk(text: str, chunk_size: int, overlap: int) -> list[str]:
 
 def process_section_doc(doc: dict, id_prefix: str,
                         chunk_size: int, overlap: int) -> list[dict]:
-    """Chunk a Wikipedia-style document that has a ``sections`` list."""
+    """Chunk doc with sections (e.g. Wikipedia)."""
     records: list[dict] = []
     for sec_idx, section in enumerate(doc["sections"]):
         heading = section.get("heading", "")
@@ -104,7 +99,7 @@ def process_section_doc(doc: dict, id_prefix: str,
 
 def process_general_doc(doc: dict, id_prefix: str,
                         chunk_size: int, overlap: int) -> list[dict]:
-    """Chunk a general-scrape document that has a ``content`` field."""
+    """Chunk doc with content field."""
     text = doc.get("content", "")
     if not text or not text.strip():
         return []

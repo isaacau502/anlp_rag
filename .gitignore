@@ -1,7 +1,8 @@
 .env
 test/
-evaluation/results/
-evaluation/*.py
+evaluation/
 system_outputs/
 answers/
 scripts/
+data/raw/
+data/baseline_data/

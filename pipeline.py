@@ -1,25 +1,8 @@
-"""End-to-end RAG pipeline.
-
-Takes a JSON file of questions, retrieves relevant chunks,
-generates answers using an LLM, and saves results.
-
-Usage:
-    python pipeline.py --questions queries/leaderboard_queries.json --output system_outputs/system_output_1.json
-
-    # Use specific retrieval mode
-    python pipeline.py --questions queries/leaderboard_queries.json --output system_outputs/system_output_1.json --retrieval-mode dense
-
-    # Closed-book baseline (no retrieval)
-    python pipeline.py --questions data/eval/eval_set.json --output system_outputs/closedbook.json --retrieval-mode none
-
-    # Log retrieval details
-    python pipeline.py --questions data/eval/eval_set.json --output system_outputs/hybrid.json --log-retrieval
-"""
+"""RAG pipeline: load questions, retrieve chunks, generate answers via Ollama."""
 
 import argparse
 import json
 import os
-import time
 from pathlib import Path
 
 from retrievers.dense_retriever import DenseRetriever
@@ -45,14 +28,7 @@ def build_closedbook_prompt(question: str) -> str:
 
 
 def load_questions(path: str) -> dict:
-    """Load questions from JSON file.
-
-    Handles two formats:
-      - List: [{"id": "1", "question": "..."}, ...]
-      - Dict: {"1": "question text", ...}  or  {"1": {"question": "...", "answer": "...", "type": "..."}, ...}
-
-    Returns dict mapping id -> question text.
-    """
+    """Load questions from JSON (list or dict format)."""
     with open(path, "r", encoding="utf-8") as f:
         raw = json.load(f)
     if isinstance(raw, list):
@@ -69,7 +45,6 @@ def _load_chunk_lookup() -> dict:
 
 
 def init_retriever(mode: str):
-    """Initialize the appropriate retriever based on mode."""
     chunk_lookup = _load_chunk_lookup()
     dense = DenseRetriever(DEFAULT_FAISS_INDEX, chunk_lookup=chunk_lookup)
     sparse = SparseRetriever(DEFAULT_BM25_INDEX, chunk_lookup=chunk_lookup)
@@ -81,7 +56,6 @@ def init_retriever(mode: str):
 
 def run_pipeline(questions: dict, retriever, generator, top_k: int,
                  log_retrieval: bool = False, retrieval_mode: str = "hybrid") -> tuple[dict, dict | None]:
-    """Run the full RAG pipeline on all questions."""
     answers = {}
     retrieval_log = {} if log_retrieval else None
     total = len(questions)
@@ -112,13 +86,11 @@ def run_pipeline(questions: dict, retriever, generator, top_k: int,
             retrieval_log[qid]["answer"] = answer
         answers[qid] = answer
         print(f"  -> {answer}")
-        time.sleep(1)
 
     return answers, retrieval_log
 
 
 def save_answers(answers: dict, output_path: str):
-    """Save answers to JSON file in submission format."""
     output = {"andrewid": "yau", **answers}
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
@@ -127,7 +99,6 @@ def save_answers(answers: dict, output_path: str):
 
 
 def save_retrieval_log(retrieval_log: dict, output_path: str):
-    """Save retrieval log to evaluation/results/."""
     stem = Path(output_path).stem
     log_dir = os.path.join("evaluation", "results")
     os.makedirs(log_dir, exist_ok=True)

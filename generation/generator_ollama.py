@@ -1,7 +1,4 @@
-"""LLM generator for RAG pipeline.
-
-Sends a prompt to a local Ollama instance and returns the answer.
-"""
+"""LLM generator for RAG pipeline. Uses local Ollama."""
 
 import requests
 
@@ -11,9 +8,7 @@ OLLAMA_API_URL = "http://localhost:11434/api/chat"
 def build_prompt(question: str, chunks: list[dict]) -> str:
     context = "\n\n".join(chunk["text"] for chunk in chunks)
     return (
-        "You are a strict data extraction AI. Answer the question using the context provided below.\n"
-        "If the context does not contain the answer, use your internal knowledge to provide the most accurate, concise entity or phrase possible.\n"
-        "Answer should be concise and in one sentence.\n"
+        "Answer the question using the context below. Be concise.\n"
         f"Context:\n{context}\n\n"
         f"Question: {question}\n\n"
         "Answer:"

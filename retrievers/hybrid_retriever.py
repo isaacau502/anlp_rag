@@ -11,7 +11,6 @@ class HybridRetriever:
         self.rrf_k = rrf_k
 
     def _rrf_merge(self, dense_chunks: list, sparse_chunks: list, k: int) -> list[tuple[dict, float]]:
-        """Merge dense and sparse results using RRF. Returns list of (chunk, score) tuples."""
         rrf_scores: dict[str, float] = {}
         chunk_map: dict[str, dict] = {}
         for rank, chunk in enumerate(dense_chunks):
